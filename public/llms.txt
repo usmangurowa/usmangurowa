@@ -2,13 +2,11 @@
 
 ## About
 
-Software engineer building products, AI workflows and integrations across mobile, web and desktop.
+Full-Stack Product Engineer (TypeScript / React / AI) shipping production web, mobile, and agentic systems end to end.
 
-I'm currently building [WispKit](https://wispkit.io), a platform for setting up and running Wi-Fi hotspot and WISP businesses on MikroTik routers, and I'm open to new engineering roles and consulting.
+I'm currently building [WispKit](https://wispkit.io), a multi-platform SaaS and Android app for automating MikroTik Wi-Fi hotspot and WISP networks — and I'm open to remote Full-Stack Product or AI-Native engineering roles and scoped 30–60 day contracts.
 
-Most recently, I was a Software Engineer at [Levenza](https://levenza.com/), working on desktop experiences, backend services and AI-agent integrations. Before that, I built and released apps as the sole mobile developer at Goalr and Scrim, led front-end development at Brimble, and worked across mobile and web at Yusra and Chimoney.
-
-At GenzTechies, I build community tools, mentor developers and help organize hackathons.
+Most recently, I was a Software Engineer at [Levenza](https://levenza.com/), building desktop conversational surfaces, backend APIs, device-session security, and observable AI-agent workflows across Slack and Microsoft Teams. Previously, I shipped fintech wallets, payments, and mobile apps end to end at Chimoney, Scrim, Yusra, and Goalr, and owned core web application architecture and GitHub/Google/Firebase integrations at Brimble.
 
 ## Links
 
@@ -17,114 +15,86 @@ At GenzTechies, I build community tools, mentor developers and help organize hac
 - [GitHub](https://github.com/usmangurowa)
 - [LinkedIn](https://linkedin.com/in/usmangurowa)
 - [Email](mailto:me@usmangurowa.dev)
-- [All résumés](https://usmangurowa.dev/resume)
-- [General résumé (PDF)](https://usmangurowa.dev/resume/general.pdf)
-- [Backend résumé (PDF)](https://usmangurowa.dev/resume/backend.pdf)
-- [Frontend résumé (PDF)](https://usmangurowa.dev/resume/frontend.pdf)
-- [Mobile résumé (PDF)](https://usmangurowa.dev/resume/mobile.pdf)
+- [All résumés (1-page ATS PDFs)](https://usmangurowa.dev/resume)
+- [Full-Stack Product Engineer résumé (PDF)](https://usmangurowa.dev/resume/product.pdf)
+- [AI-Native Full-Stack Engineer résumé (PDF)](https://usmangurowa.dev/resume/ai.pdf)
+- [Mobile & Full-Stack Engineer résumé (PDF)](https://usmangurowa.dev/resume/mobile.pdf)
+
+## Featured Case Studies
+
+### WispKit (2026 – Present) — Live SaaS & Mobile Product
+
+[WispKit](https://wispkit.io): End-to-end SaaS platform and Android app for provisioning, monitoring, and monetizing MikroTik Wi-Fi hotspot and WISP networks.
+Built with: TypeScript, Next.js, React Native, Expo, Node.js, PostgreSQL, MikroTik RouterOS, Telegram API.
+Problem: WISP and hotspot operators rely on brittle manual MikroTik RouterOS setups and operate behind CGNAT or Starlink without static public IPs, making remote management, billing, and outage response painful.
+Architecture: Designed automated RouterOS provisioning, NAT-tolerant remote router management without public IPs, printable voucher batch pipelines, online payment flows, and real-time email/Telegram access-point alerting across web, mobile, and desktop.
+Key tradeoff: Built outbound NAT-traversal management instead of requiring per-router static IPs or manual VPN tunnels—drastically lowering operator onboarding friction while staying resilient across cellular and Starlink uplinks.
+Shipped: Live in production at wispkit.io and published on [Google Play](https://play.google.com/store/apps/details?id=io.wispkit.app).
+
+### Levenza (Mar 2025 – Dec 2026) — AI Agent Systems & Reliability
+
+[Levenza](https://levenza.com/): Production AI platform automating administrative workflows across desktop clients, backend services, and Slack/Microsoft Teams integrations.
+Built with: TypeScript, React, Node.js, PostgreSQL, AI Agent Workflows, Slack & Teams APIs.
+Problem: Administrative AI agents break silently when workflows encounter unstructured email attachments (PDFs, images, calendar invites) across Slack and Teams, or when multi-device sessions drift out of sync.
+Architecture: Extended backend AI-agent pipelines to ingest and process PDFs, images, and meeting invitations across Slack and Microsoft Teams; built interactive desktop chat/conversation surfaces connected to backend APIs; shipped full-stack device-session management with single and bulk sign-out.
+Key tradeoff: Invested in structured failure telemetry, integration tests, and deterministic workflow-replay coverage alongside feature shipping so non-deterministic agent failures could be reproduced and fixed before impacting customer workspaces.
+Shipped: Production desktop surfaces, session-security APIs, and observable AI-agent workflows at levenza.com.
+
+### Scrim & Chimoney (2022 – 2024) — Fintech Payments & Wallets
+
+[Chimoney](https://chimoney.io) / [Google Play (Scrim → Chimoney)](https://play.google.com/store/apps/details?id=com.usescrim.app): High-trust consumer and business payment apps spanning wallets, biometric security, crypto swaps, and global transfers across iOS, Android, and web.
+Built with: TypeScript, React Native, Expo, React, Firebase, Reanimated, Payments & Wallet APIs.
+Problem: Cross-border payments and rewards apps demand airtight device security, dependable multi-channel payouts (email, phone, crypto), and rapid iteration without compromising wallet integrity.
+Architecture: Engineered Scrim's mobile app from zero to iOS and Android release—building wallet flows, biometric auth, encrypted secure storage, push notifications, and OTA updates—plus web features and payment/swap API integrations; subsequently shipped wallet and global payout features across web and mobile at Chimoney.
+Key tradeoff: Standardized on Expo with native biometric/secure-storage primitives and OTA updates so critical payment UX fixes could ship immediately without multi-day app-store review bottlenecks.
+Shipped: Released to iOS and Android; Scrim's Google Play listing transitioned directly into the Chimoney app.
 
 ## Work
 
-- **WispKit** — Founder & software engineer (2026 – Now). Building a platform for setting up, monitoring and running Wi-Fi hotspot and WISP businesses on MikroTik routers across web, mobile and desktop.
-- **Levenza** — Software Engineer (Mar 2025 – Dec 2026). Built desktop features and backend services for an AI platform that automates administrative work. Contributed to conversational interfaces, device-session management, email-attachment processing, and improving the reliability and monitoring of agent workflows.
-- **GenzTechies** — Software engineering lead (Aug 2022 – Now). Build the community's web applications, mentor developers and help organize hackathons.
-- **Brimble** — Software engineer (Aug 2022 – Early 2025). Led front-end development for a web hosting platform, including authentication and third-party integrations.
-- **Yusra** — Software engineer (Mar 2024 – Dec 2024). Built and shipped the mobile and web applications for a brand-wallet shopping and rewards product.
-- **Terrahaptix** — Hardware engineering intern (Sep 2024 – Dec 2024). Built and maintained drones during a hardware engineering internship.
-- **Chimoney** — Full-stack developer (Mar 2024 – Jun 2024). Built payments, wallets and payouts features across Chimoney's mobile and web apps, shipping iteratively in an agile team.
-- **Goalr** — Mobile developer (Jul 2023 – Mar 2024). Sole mobile developer, responsible for the fitness app from interface development through release.
+- **WispKit** — Founder & Full-Stack Engineer (2026 – Now). Architected and shipped a cross-platform SaaS and Android app for setting up, monitoring, and operating Wi-Fi hotspot and WISP businesses on MikroTik routers.
+- **Levenza** — Software Engineer (Mar 2025 – Dec 2026). Engineered desktop interfaces, backend services, and AI-agent workflows for an administrative automation platform spanning Slack, Microsoft Teams, and multi-device session security.
+- **GenzTechies** — Software Engineering Lead (Aug 2022 – Now). Build and maintain full-stack community web applications with Next.js and PostgreSQL, mentor engineers, and co-organize hackathons.
+- **Brimble** — Software Engineer (Aug 2022 – Early 2025). Owned customer-facing web application architecture for a cloud hosting platform, including authentication, validation, and GitHub/Google/Firebase integrations.
+- **Yusra** — Software Engineer (Mar 2024 – Dec 2024). Built and shipped the full-stack mobile and web applications for a brand-wallet shopping and rewards platform using React Native, Next.js, and Supabase.
+- **Terrahaptix** — Hardware Engineering Intern (Sep 2024 – Dec 2024). Assembled, tested, and maintained autonomous drones during a hardware engineering internship.
+- **Chimoney** — Full-Stack Developer (Mar 2024 – Jun 2024). Shipped payments, wallets, and global payout features across Chimoney's mobile and web products in an agile engineering team.
+- **Goalr** — Mobile Engineer (Jul 2023 – Mar 2024). Sole mobile engineer responsible for architecture, multi-provider health integrations, and iOS/Android releases.
 - **Aviato** — Backend Engineer (2023 – 2024).
-- **Scrim** — Mobile developer (2022 – 2023). Built and released the rewards and payments app as the sole mobile developer; also contributed to the web app and API integrations.
-- **EarlyBean** — Mobile app developer (Aug 2022 – Mar 2023). Sole mobile developer for a finance app that helps families teach children about money. Worked on the interface and business logic.
-- **Cykmore** — Front-end engineer (Aug 2022 – Jan 2023). Built front-end features with Vue.js and Nuxt.js for a recruitment technology company, working alongside other developers.
-- **BuildBrothers** — Software engineer intern (2021 – 2022). Started my career at BuildBrothers' BuildSpace hub, building web applications and learning production software development.
+- **Scrim** — Mobile & Full-Stack Engineer (2022 – 2023). Sole mobile engineer behind a rewards and payments app shipped to iOS and Android; also built web features and payment/swap API integrations.
+- **EarlyBean** — Mobile Engineer (Aug 2022 – Mar 2023). Sole mobile engineer for a family finance app teaching children money habits, owning client architecture and business logic.
+- **Cykmore** — Web Software Engineer (Aug 2022 – Jan 2023). Shipped Vue.js and Nuxt.js web features for recruitment software alongside a cross-functional engineering team.
+- **BuildBrothers** — Software Engineer Intern (2021 – 2022). Started shipping production web apps at BuildSpace hub, including the WhoDeySell local marketplace.
 
-## Projects
+## More Shipped Products
 
-### WispKit (2026 – Present)
+- **Silo** (2025 – 2026, https://silo.ng): Mobile-first personal finance product with transaction intelligence, fund locking, group savings, and bill splitting.
+- **Kodo** (2025 – 2026, https://kodo.codes): Developer productivity and coding-session tracking platform spanning mobile, web, and IDE extensions.
+- **Yusra** (2024, https://yusra.app): Full-stack brand-wallet shopping and rewards platform shipped across React Native, Next.js, and Supabase.
+- **Goalr** (2023 – 2024, https://goalr.world): Fitness app syncing Apple Health, Strava, Garmin, and Google Fit across walks, runs, and rides; built and shipped solo to iOS and Android.
+- **Brimble** (2022 – 2025, https://brimble.io): Cloud hosting platform for deploying modern web apps with GitHub, Google, and Firebase integrations.
+- **GenzTechies** (2023, https://genztechies.com): Full-stack community web platform for young technologists across Africa.
+- **Penter** (2023 – 2024, https://penter.xyz): Data-driven design generator turning CSV and JSON datasets into dynamic visual templates.
+- **WhoDeySell** (2021 – 2022, https://whodeysell.com.ng): Local marketplace featuring price discovery and Swap-It item trading, built at BuildBrothers.
 
-[WispKit](https://wispkit.io): A platform for setting up, monitoring and running Wi-Fi hotspot and WISP businesses on MikroTik routers.
-Built with: TypeScript, React Native, Expo, Next.js, MikroTik RouterOS.
-My role: Founder and sole engineer, designing and building the product across web, mobile, desktop and router automation.
-What I built: Automated RouterOS provisioning, remote management behind mobile networks or Starlink without a public IP, printable voucher batches and online payments, plus real-time access-point alerts via email and Telegram.
-Shipped: Live at wispkit.io and released on Google Play.
-On [Google Play](https://play.google.com/store/apps/details?id=io.wispkit.app).
+## Skills
 
-### Goalr (2023 – 2024)
-
-[Goalr](https://goalr.world): A fitness app that brings walks, runs and rides into one place.
-Built with: React Native, Expo, TypeScript.
-My role: Sole mobile developer, responsible for the interface, integrations and release.
-What I built: Connected Apple Health, Strava, Garmin and Google Fit so the app could sync activity from different services.
-Shipped: Released to the App Store and Google Play on a tight timeline.
-On the [App Store](https://apps.apple.com/us/app/goalr-walk-run-ride-earn/id6465899289) and [Google Play](https://play.google.com/store/apps/details?id=com.goalr).
-
-### Scrim (2022 – 2023)
-
-[Scrim](https://play.google.com/store/apps/details?id=com.usescrim.app): A rewards and payments app for earning as you spend and sending transfers by email or phone.
-Built with: React Native, Expo, TypeScript, Firebase, Reanimated.
-My role: Sole mobile developer, building the interface and business logic from the ground up.
-What I built: Wallet and payment flows, biometric authentication, secure storage, push notifications and over-the-air updates. Also contributed to web features and API integrations for payments, crypto swaps and global transfers.
-Shipped: Released to iOS and Android. The original Google Play listing now belongs to the Chimoney app.
-
-### Yusra (2024)
-
-[Yusra](https://yusra.app): A brand-wallet shopping and rewards product.
-Built with: React Native, Expo, Next.js, TypeScript, PostgreSQL, Supabase.
-My role: Full-stack engineer across the mobile app and web application.
-What I built: React Native and Expo mobile experiences alongside a Next.js web application, covering store discovery, brand wallets, rewards and shopping.
-Shipped: Both the mobile and web applications.
-
-### Brimble (2022 – 2025)
-
-[Brimble](https://brimble.io): A platform for shipping modern websites and applications. Led the front-end implementation, including authentication, validation and third-party integrations.
-Built with: Next.js, TypeScript, Tailwind CSS, shadcn/ui.
-
-### GenzTechies (2023)
-
-[GenzTechies](https://genztechies.com): Web applications for a community of young people working in technology.
-Built with: Next.js, TypeScript, PostgreSQL, Prisma, Tailwind CSS.
-
-### Silo (2025 – 2026)
-
-[Silo](https://silo.ng): A mobile-first personal finance app with transaction intelligence, fund locking, group savings and bill splitting.
-Built with: React Native, Expo, TypeScript, Zustand, Tailwind CSS.
-
-### Kodo (2025 – 2026)
-
-[Kodo](https://kodo.codes): A developer productivity and session tracking platform spanning mobile, web and IDE extensions.
-Built with: TypeScript, React Native, Expo, Next.js.
-
-### Penter (2023 – 2024)
-
-[Penter](https://penter.xyz): A design tool that turns CSV or JSON data into dynamic designs using text, images and colours.
-Built with: Next.js, TypeScript, PostgreSQL, Prisma, Tailwind CSS.
-
-### WhoDeySell (2021 – 2022)
-
-[WhoDeySell](https://whodeysell.com.ng): A local marketplace with price discovery and a Swap-It feature for trading items. Built while at BuildBrothers.
-Built with: React, Next.js, JavaScript.
+- **Languages:** TypeScript, JavaScript, Python
+- **AI & Workflows:** Vercel AI SDK, Anthropic, Gemini, OpenRouter, Temporal, Braintrust
+- **Web & Mobile:** React, Next.js, React Native, Expo, Tailwind CSS, TanStack Query, Vue.js, Nuxt.js
+- **Backend & Data:** Node.js, Bun, Hono, PostgreSQL, Redis, Drizzle, Prisma, Supabase, Better Auth
+- **Payments & Comms:** Stripe, Paddle, Flutterwave, Telegram, Resend
+- **Infra & Quality:** Docker, Coolify, Cloudflare Workers, Vercel, Sentry, Vitest, Playwright
 
 ## Recognition
 
-- 1st place, GenzTechies Hackfest (Jul 2022). Won with SafePal, a mobile app for reporting missing persons that uses consent-based location tracking to give security agencies the data they need to find them.
-- Core organiser of GenzTechies hackathons (2023 – Now). The win brought me into the GenzTechies core community, where I've since been a core organizer of two more hackathons.
+- 1st place, GenzTechies Hackfest (Jul 2022) — SafePal, a missing-person reporting mobile app using consent-based location tracking.
+- Core organizer, GenzTechies hackathons (2023 – Now).
 
 ## Education
 
 - B.Sc. Computer Science, Taraba State University (2022 – 2025)
 - Diploma in Computer Science, Nigerian Army College of Environmental Science and Technology (2018 – 2021)
 
-## Skills
-
-- **Languages:** TypeScript, JavaScript, Python
-- **Mobile:** React Native, Expo, EAS, Reanimated, Skia
-- **Frontend:** React, Next.js, Vue.js, Nuxt.js, Tailwind CSS, TanStack Query
-- **Backend:** Node.js, Hono, PostgreSQL, Redis, Prisma, Drizzle, Supabase
-- **AI:** AI SDK, Anthropic, Gemini
-- **Infrastructure:** Docker, Coolify, Cloudflare Workers, Vercel
-- **Testing:** Vitest, Playwright
-
 ## Contact
 
-For engineering roles, collaborations, or a conversation about something you're building, email [me@usmangurowa.dev](mailto:me@usmangurowa.dev).
+For remote full-stack product or AI-native engineering roles, or scoped 30–60 day contracts, email [me@usmangurowa.dev](mailto:me@usmangurowa.dev).

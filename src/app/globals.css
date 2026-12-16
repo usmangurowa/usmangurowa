@@ -351,6 +351,47 @@
     color: var(--muted);
     font-variant-numeric: tabular-nums;
   }
+  .work-category {
+    font-size: 0.78125rem;
+    color: var(--muted);
+    padding: 0.08rem 0.45rem;
+    border: 1px solid var(--rule);
+    border-radius: 999px;
+  }
+  .archive {
+    margin-top: 1.4rem;
+    padding-top: 1rem;
+    border-top: 1px dotted var(--rule);
+  }
+  .archive summary {
+    cursor: pointer;
+    color: var(--ink);
+    font-size: 0.875rem;
+    font-weight: 500;
+    list-style: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+  }
+  .archive summary::-webkit-details-marker {
+    display: none;
+  }
+  .archive summary::before {
+    content: "+";
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+    width: 0.75rem;
+  }
+  .archive[open] summary::before {
+    content: "−";
+  }
+  .archive-list {
+    margin-top: 0.9rem;
+  }
+  .archive-stack {
+    color: var(--muted);
+    font-size: 0.8125rem;
+  }
   .work p {
     max-width: 31rem;
     margin: 0.2rem 0 0.45rem;

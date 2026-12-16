@@ -2,7 +2,7 @@ import type { SkillIconName } from "@/components/skill-icon";
 import { career } from "./career";
 import { resumePath } from "./resumes";
 
-export type { LinkKind, ProjectLink, Project } from "./career";
+export type { CaseStudy, LinkKind, ProjectLink, Project } from "./career";
 
 export type Job = {
   role: string;
@@ -28,29 +28,35 @@ export type Skill = {
   icon?: SkillIconName;
 };
 
+const CASE_STUDY_ARCHIVE_EXCLUDE = new Set(["wispkit", "scrim"]);
+
 export const profile = {
   name: career.name,
   handle: career.handle,
   url: career.url,
   location: career.location,
-  title: "Software engineer",
-  standfirst: "Software engineer building products, AI workflows and integrations across mobile, web and desktop.",
+  locationShort: career.locationShort,
+  title: "Full-Stack Product Engineer",
+  standfirst:
+    "Full-Stack Product Engineer (TypeScript / React / AI) shipping production web, mobile, and agentic systems end to end.",
   description:
-    "Usman Hassan is a software engineer building products, AI workflows and integrations across mobile, web and desktop — currently building WispKit, previously at Levenza, and open to new engineering roles and consulting.",
+    "Usman Hassan is a Full-Stack Product Engineer (TypeScript, React, React Native, Node.js, AI workflows) shipping production web, mobile, and agentic systems — currently building WispKit, previously at Levenza, and open to remote engineering roles and scoped contracts.",
   currentRole: career.work[0],
   currentFocus:
-    "a platform for setting up and running Wi-Fi hotspot and WISP businesses on MikroTik routers, and I'm open to new engineering roles and consulting.",
+    "a multi-platform SaaS and Android app for automating MikroTik Wi-Fi hotspot and WISP networks — and I'm open to remote Full-Stack Product or AI-Native engineering roles and scoped 30–60 day contracts.",
   previousRole: career.work[1],
-  previousFocus: "working on desktop experiences, backend services and AI-agent integrations.",
+  previousFocus:
+    "building desktop conversational surfaces, backend APIs, device-session security, and observable AI-agent workflows across Slack and Microsoft Teams.",
   bio: [
-    "Before that, I built and released apps as the sole mobile developer at Goalr and Scrim, led front-end development at Brimble, and worked across mobile and web at Yusra and Chimoney.",
-    "At GenzTechies, I build community tools, mentor developers and help organize hackathons.",
+    "Previously, I shipped fintech wallets, payments, and mobile apps end to end at Chimoney, Scrim, Yusra, and Goalr, and owned core web application architecture and GitHub/Google/Firebase integrations at Brimble.",
   ],
   email: career.email,
-  resume: resumePath("general"),
+  resume: resumePath("ai"),
   socials: career.socials,
   work: career.work satisfies Job[],
+  caseStudies: career.caseStudies,
   projects: career.projects,
+  archivedProjects: career.projects.filter((project) => !CASE_STUDY_ARCHIVE_EXCLUDE.has(project.id)),
 
   recognition: [
     {
@@ -58,15 +64,15 @@ export const profile = {
       detail: "GenzTechies Hackfest",
       href: "https://github.com/usmangurowa/safepal",
       start: "Jul 2022",
-      note: "Won 1st place at the inaugural GenzTechies Hackfest, my first-ever hackathon, with SafePal, a mobile app for reporting missing persons that uses consent-based location tracking to give security agencies the data they need to find them.",
+      note: "Won 1st place at the inaugural GenzTechies Hackfest with SafePal, a missing-person reporting mobile app using consent-based location tracking.",
     },
     {
-      name: "Core organiser",
+      name: "Core organizer",
       detail: "GenzTechies hackathons",
       href: "https://genztechies.com",
       start: "2023",
       end: "Now",
-      note: "The win brought me into the GenzTechies core community, where I've since been a core organizer of two more hackathons.",
+      note: "Software engineering lead and core organizer across multiple hackathons, mentoring builders and shipping community web tooling.",
     },
   ] satisfies LedgerItem[],
   education: career.education satisfies LedgerItem[],
@@ -81,58 +87,64 @@ export const profile = {
       ],
     },
     {
-      group: "Mobile",
+      group: "AI & Workflows",
       items: [
-        { name: "React Native", icon: "react" },
-        { name: "Expo", icon: "expo" },
-        { name: "EAS" },
-        { name: "Reanimated" },
-        { name: "Skia" },
+        { name: "Vercel AI SDK", icon: "vercel" },
+        { name: "Anthropic", icon: "anthropic" },
+        { name: "Gemini", icon: "gemini" },
+        { name: "OpenRouter", icon: "openrouter" },
+        { name: "Temporal", icon: "temporal" },
+        { name: "Braintrust", icon: "braintrust" },
       ],
     },
     {
-      group: "Frontend",
+      group: "Web & Mobile",
       items: [
         { name: "React", icon: "react" },
         { name: "Next.js", icon: "nextjs" },
-        { name: "Vue.js", icon: "vue" },
-        { name: "Nuxt.js", icon: "nuxt" },
+        { name: "React Native", icon: "react" },
+        { name: "Expo", icon: "expo" },
         { name: "Tailwind CSS", icon: "tailwind" },
         { name: "TanStack Query", icon: "reactquery" },
+        { name: "Vue.js", icon: "vue" },
+        { name: "Nuxt.js", icon: "nuxt" },
       ],
     },
     {
-      group: "Backend",
+      group: "Backend & Data",
       items: [
         { name: "Node.js", icon: "node" },
+        { name: "Bun", icon: "bun" },
         { name: "Hono", icon: "hono" },
         { name: "PostgreSQL", icon: "postgres" },
         { name: "Redis", icon: "redis" },
-        { name: "Prisma", icon: "prisma" },
         { name: "Drizzle", icon: "drizzle" },
+        { name: "Prisma", icon: "prisma" },
         { name: "Supabase", icon: "supabase" },
+        { name: "Better Auth", icon: "betterauth" },
       ],
     },
     {
-      group: "AI",
+      group: "Payments & Comms",
       items: [
-        { name: "AI SDK", icon: "vercel" },
-        { name: "Anthropic", icon: "anthropic" },
-        { name: "Gemini", icon: "gemini" },
+        { name: "Stripe", icon: "stripe" },
+        { name: "Paddle", icon: "paddle" },
+        { name: "Flutterwave" },
+        { name: "Telegram", icon: "telegram" },
+        { name: "Resend", icon: "resend" },
       ],
     },
     {
-      group: "Infrastructure",
+      group: "Infra & Quality",
       items: [
         { name: "Docker", icon: "docker" },
         { name: "Coolify", icon: "coolify" },
         { name: "Cloudflare Workers", icon: "cloudflare" },
         { name: "Vercel", icon: "vercel" },
+        { name: "Sentry", icon: "sentry" },
+        { name: "Vitest", icon: "vitest" },
+        { name: "Playwright" },
       ],
-    },
-    {
-      group: "Testing",
-      items: [{ name: "Vitest", icon: "vitest" }, { name: "Playwright" }],
     },
   ] satisfies { group: string; items: Skill[] }[],
 } as const;

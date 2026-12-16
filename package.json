@@ -10,7 +10,11 @@
     "contributions:check": "node --experimental-strip-types scripts/check-contributions.mjs",
     "resumes:generate": "tsx scripts/generate-resumes.tsx",
     "resumes:check": "tsx scripts/generate-resumes.tsx --check",
-    "resumes:test": "tsx scripts/check-resumes.tsx"
+    "resumes:test": "tsx scripts/check-resumes.tsx",
+    "resume:tailor": "tsx scripts/tailor-resume.tsx",
+    "jobs:init": "tsx scripts/job-hunt/init.ts",
+    "jobs:pipeline": "tsx scripts/job-hunt/pipeline.ts",
+    "jobs:source": "tsx scripts/job-hunt/source.ts"
   },
   "dependencies": {
     "cheerio": "^1.2.0",
