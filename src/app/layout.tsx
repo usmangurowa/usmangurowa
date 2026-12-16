@@ -38,12 +38,12 @@ const brandVariables: CSSProperties & Record<`--${string}`, string> = {
 export const metadata: Metadata = {
   metadataBase: new URL(profile.url),
   title: {
-    default: `${profile.name}, ${profile.title.toLowerCase()}`,
+    default: `${profile.name} — ${profile.title}`,
     template: `%s | ${profile.name}`,
   },
   description: profile.description,
   openGraph: {
-    title: `${profile.name}, ${profile.title.toLowerCase()}`,
+    title: `${profile.name} — ${profile.title}`,
     description: profile.description,
     url: profile.url,
     siteName: profile.name,
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${profile.name}, ${profile.title.toLowerCase()}`,
+    title: `${profile.name} — ${profile.title}`,
     description: profile.description,
     creator: `@${profile.handle}`,
   },

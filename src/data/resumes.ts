@@ -1,3 +1,5 @@
+export type ResumeBulletRef = string | { text: string };
+
 export type ResumeVariant = {
   id: string;
   label: string;
@@ -5,126 +7,93 @@ export type ResumeVariant = {
   description: string;
   summary: string;
   skills: { label: string; items: string[] }[];
-  bullets: Record<string, string[]>;
+  featuredWork: string[];
+  bullets: Record<string, ResumeBulletRef[]>;
+  earlierExperience: string;
   projects: string[];
 };
 
 export const resumes: ResumeVariant[] = [
   {
-    id: "general",
-    label: "General",
-    title: "Software Engineer",
-    description: "A balanced overview of full-stack product engineering, AI workflows, and mobile, web and desktop work.",
-    summary: "Software engineer building products, AI workflows and integrations across mobile, web and desktop since 2021. Currently building WispKit for MikroTik hotspot and WISP operators, and open to new engineering roles and consulting. Most recently at Levenza, working on AI-agent workflows, backend services and desktop experiences.",
+    id: "product",
+    label: "Full-Stack Product",
+    title: "Full-Stack Product Engineer (TypeScript / React / AI)",
+    description:
+      "Primary 1-page résumé for B2B SaaS, fintech, and startup product engineering roles — leading with end-to-end product ownership, backend systems, payments, and AI workflows.",
+    summary:
+      "Full-Stack Product Engineer with 5+ years shipping production web, mobile, desktop, and backend systems in TypeScript, React, Next.js, React Native, Node.js, and PostgreSQL. Founder & sole engineer of WispKit (SaaS + Google Play app) and previously Software Engineer at Levenza shipping AI-agent workflows, session security, and Slack/Teams integrations.",
     skills: [
-      { label: "Languages", items: ["TypeScript", "JavaScript", "Python"] },
-      { label: "Mobile and web", items: ["React Native", "Expo", "React", "Next.js", "Vue.js", "Nuxt.js", "Tailwind CSS"] },
-      { label: "Backend, AI and data", items: ["Node.js", "Hono", "Vercel AI SDK", "Drizzle", "Prisma", "PostgreSQL", "Redis", "Better Auth"] },
-      { label: "Delivery", items: ["Docker", "Coolify", "Git", "GitHub", "Playwright", "Vitest"] },
+      { label: "Core Stack", items: ["TypeScript", "JavaScript", "Python", "React", "Next.js", "React Native", "Expo", "Tailwind CSS"] },
+      { label: "Backend & Data", items: ["Node.js", "Bun", "Hono", "PostgreSQL", "Redis", "Drizzle", "Prisma", "Supabase", "Better Auth"] },
+      { label: "AI & Workflows", items: ["Vercel AI SDK", "Anthropic", "Gemini", "OpenRouter", "Temporal", "Braintrust", "Agent Observability"] },
+      { label: "Payments & Infra", items: ["Stripe", "Paddle", "Docker", "Coolify", "Cloudflare Workers", "Vercel", "Sentry", "Vitest", "Playwright"] },
     ],
+    featuredWork: ["wispkit", "levenza", "brimble", "yusra", "chimoney", "scrim"],
     bullets: {
       wispkit: ["platform", "networking"],
-      levenza: ["desktop", "attachments", "reliability"],
-      genztechies: ["delivery", "leadership"],
+      levenza: ["attachments", "reliability", "desktop"],
       brimble: ["delivery", "integrations"],
-      yusra: ["delivery", "fullstack"],
-      terrahaptix: [],
+      yusra: ["fullstack"],
       chimoney: ["payments"],
-      goalr: ["delivery", "integrations"],
-      aviato: [],
       scrim: ["delivery", "security"],
-      earlybean: ["delivery"],
-      cykmore: ["web"],
-      buildbrothers: ["delivery"],
     },
-    projects: ["wispkit", "silo", "kodo"],
+    earlierExperience:
+      "Goalr (Mobile Engineer, 2023–2024: iOS/Android app syncing Apple Health, Strava, Garmin & Google Fit) · GenzTechies (Engineering Lead, 2022–Present) · EarlyBean, Cykmore & BuildBrothers (2021–2023)",
+    projects: ["silo", "kodo"],
   },
   {
-    id: "backend",
-    label: "Backend",
-    title: "Software Engineer | Backend Focus",
-    description: "Emphasizes APIs, AI workflows, data, authentication and payment-related product work.",
-    summary: "Software engineer focused on APIs, AI workflows, data and integrations, open to new engineering roles and consulting. Currently building WispKit's automated MikroTik RouterOS provisioning, remote router management and alerting systems. Previously at Levenza, built backend services and AI-agent integrations spanning device sessions, email attachments and workflow reliability.",
+    id: "ai",
+    label: "AI-Native Full-Stack",
+    title: "AI-Native Full-Stack Engineer (TypeScript / Agent Workflows / Systems)",
+    description:
+      "1-page résumé for AI-first startups and developer-tool teams — putting production AI-agent pipelines, workflow observability/replay, tool integrations, and backend reliability first.",
+    summary:
+      "AI-Native Full-Stack Engineer shipping agentic workflows, backend services, and TypeScript products since 2021. Built attachment-processing AI agents, Slack/Teams integrations, failure telemetry, and deterministic workflow-replay coverage at Levenza; currently shipping automated RouterOS provisioning and alerts at WispKit.",
     skills: [
-      { label: "Languages and runtime", items: ["TypeScript", "JavaScript", "Python", "Node.js", "Bun"] },
-      { label: "APIs and data", items: ["Hono", "Express.js", "Drizzle", "Prisma", "PostgreSQL", "Redis", "Supabase", "Firebase"] },
-      { label: "Auth and services", items: ["Better Auth", "Vercel AI SDK", "Stripe", "Paddle", "Resend"] },
-      { label: "Infrastructure and tests", items: ["Docker", "Coolify", "Cloudflare Workers", "Infisical", "Vitest", "Playwright"] },
+      { label: "AI & Agents", items: ["Vercel AI SDK", "Anthropic", "Gemini", "OpenRouter", "Temporal", "Braintrust", "Workflow Replay", "Failure Telemetry"] },
+      { label: "Backend & APIs", items: ["TypeScript", "Python", "Node.js", "Bun", "Hono", "PostgreSQL", "Redis", "Drizzle", "Prisma", "Better Auth"] },
+      { label: "Product Surfaces", items: ["React", "Next.js", "React Native", "Expo", "Tailwind CSS", "TanStack Query", "Slack & Teams APIs"] },
+      { label: "Infra & Quality", items: ["Docker", "Coolify", "Cloudflare Workers", "Vercel", "Sentry", "Vitest", "Playwright", "Stripe", "Paddle"] },
     ],
+    featuredWork: ["wispkit", "levenza", "brimble", "yusra", "chimoney", "scrim"],
     bullets: {
       wispkit: ["networking", "platform"],
-      levenza: ["sessions", "attachments", "reliability"],
-      genztechies: ["delivery"],
+      levenza: ["attachments", "reliability", "sessions", "desktop"],
       brimble: ["integrations"],
-      yusra: ["delivery", "fullstack"],
-      terrahaptix: [],
-      chimoney: ["payments", "collaboration"],
-      goalr: ["integrations"],
-      aviato: [],
-      scrim: ["integrations", "security"],
-      earlybean: ["delivery"],
-      cykmore: ["web"],
-      buildbrothers: ["delivery"],
-    },
-    projects: ["wispkit", "silo", "kodo"],
-  },
-  {
-    id: "frontend",
-    label: "Frontend",
-    title: "Software Engineer | Frontend Focus",
-    description: "Emphasizes interfaces, React and Next.js, state and integrations.",
-    summary: "Software engineer building web and desktop interfaces, open to new engineering roles and consulting. Currently building WispKit across web, mobile and desktop. Previously at Levenza, connected desktop chat and settings experiences to backend APIs and agent workflows, and led frontend delivery at Brimble with React, Next.js and TypeScript.",
-    skills: [
-      { label: "Languages", items: ["TypeScript", "JavaScript", "HTML", "CSS"] },
-      { label: "Frameworks", items: ["React", "Next.js", "Vue.js", "Nuxt.js", "React Native"] },
-      { label: "UI and state", items: ["Tailwind CSS", "shadcn/ui", "Radix UI", "TanStack Query", "TanStack Table", "Zustand", "Zod", "Motion"] },
-      { label: "Delivery and testing", items: ["Git", "GitHub", "Vercel", "Playwright", "Vitest"] },
-    ],
-    bullets: {
-      wispkit: ["platform"],
-      levenza: ["desktop", "sessions"],
-      genztechies: ["delivery", "leadership"],
-      brimble: ["delivery", "integrations"],
-      yusra: ["web", "delivery"],
-      terrahaptix: [],
+      yusra: ["fullstack"],
       chimoney: ["payments"],
-      goalr: ["delivery"],
-      aviato: [],
-      scrim: ["delivery", "integrations"],
-      earlybean: ["delivery"],
-      cykmore: ["web"],
-      buildbrothers: ["delivery"],
+      scrim: ["integrations"],
     },
-    projects: ["wispkit", "penter", "kodo"],
+    earlierExperience:
+      "Goalr (Mobile Engineer, 2023–2024: multi-provider health API pipelines) · GenzTechies (Engineering Lead, 2022–Present) · EarlyBean & Cykmore (2022–2023) · BuildBrothers (2021–2022)",
+    projects: ["kodo", "silo"],
   },
   {
     id: "mobile",
-    label: "Mobile",
-    title: "Software Engineer | Mobile Development",
-    description: "Emphasizes React Native, Expo, device integrations and app releases.",
-    summary: "Mobile software engineer building React Native and Expo applications with TypeScript, open to new engineering roles and consulting. Currently building and shipping WispKit on Google Play, and previously sole mobile developer for Scrim, Goalr and EarlyBean with iOS and Android releases across payments, wallets and health integrations.",
+    label: "Mobile & Full-Stack",
+    title: "Mobile & Full-Stack Engineer (React Native / Expo / TypeScript)",
+    description:
+      "1-page résumé for React Native, Expo, and cross-platform mobile roles — leading with App Store and Google Play launches, device integrations, wallets, and full-stack backend ownership.",
+    summary:
+      "Mobile & Full-Stack Engineer with 5+ years shipping production React Native, Expo, and TypeScript apps to the App Store and Google Play alongside Next.js and Node.js backends. Built and shipped WispKit on Google Play, led solo mobile launches at Scrim, Goalr, and EarlyBean, and delivered mobile/web payment flows at Chimoney and Yusra.",
     skills: [
-      { label: "Core", items: ["TypeScript", "JavaScript", "React Native", "Expo"] },
-      { label: "App development", items: ["EAS", "React Navigation", "Reanimated", "Skia", "Zustand", "TanStack Query"] },
-      { label: "Device and delivery", items: ["Biometric authentication", "Secure storage", "Push notifications", "OTA updates", "App Store", "Google Play"] },
-      { label: "Services and testing", items: ["Firebase", "Supabase", "Better Auth", "Node.js", "Vitest"] },
+      { label: "Mobile & Native", items: ["React Native", "Expo", "EAS", "Reanimated", "Skia", "Biometric Auth", "Secure Storage", "OTA Updates", "App Store & Play"] },
+      { label: "Web & State", items: ["TypeScript", "JavaScript", "React", "Next.js", "Zustand", "TanStack Query", "Tailwind CSS"] },
+      { label: "Backend & AI", items: ["Node.js", "Hono", "PostgreSQL", "Supabase", "Firebase", "Drizzle", "Better Auth", "Vercel AI SDK"] },
+      { label: "Delivery & Tests", items: ["Docker", "Coolify", "Sentry", "Push Notifications", "Stripe", "Vitest", "Playwright"] },
     ],
+    featuredWork: ["wispkit", "levenza", "yusra", "chimoney", "goalr", "scrim"],
     bullets: {
       wispkit: ["mobile", "platform"],
-      levenza: ["desktop"],
-      genztechies: ["leadership"],
-      brimble: ["integrations"],
-      yusra: ["mobile", "delivery"],
-      terrahaptix: [],
+      levenza: ["desktop", "sessions"],
+      yusra: ["mobile", "fullstack"],
       chimoney: ["payments"],
       goalr: ["delivery", "integrations"],
-      aviato: [],
-      scrim: ["delivery", "security", "integrations"],
-      earlybean: ["delivery"],
-      cykmore: ["web"],
-      buildbrothers: ["delivery"],
+      scrim: ["delivery", "security"],
     },
-    projects: ["wispkit", "silo", "kodo"],
+    earlierExperience:
+      "Brimble (Software Engineer, 2022–2025: Next.js hosting platform & OAuth integrations) · EarlyBean (Sole Mobile Engineer, 2022–2023) · GenzTechies (Engineering Lead, 2022–Present) · Cykmore & BuildBrothers (2021–2023)",
+    projects: ["silo", "kodo"],
   },
 ];
 

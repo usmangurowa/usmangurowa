@@ -5,11 +5,11 @@ import { randomUUID } from "node:crypto";
 import { PdfRenderer } from "takumi-pdf";
 import { career } from "../../data/career";
 import { resumes, type ResumeVariant } from "../../data/resumes";
-import { ResumeDocument, ResumeFooter } from "../../components/pdf/resume-document";
+import { ResumeDocument } from "../../components/pdf/resume-document";
 import { pointToCssPixel } from "../../components/pdf/pdfcn/primitives";
-import { type Career, validateData } from "./data";
+import { type Career, validateData, validateVariant } from "./data";
 import { loadFonts, fontFiles } from "./fonts";
-import { inspectResume } from "./inspect";
+import { inspectResume, type ResumeReport } from "./inspect";
 import { pdfTheme as theme } from "./theme";
 
 type Output = { id: string; buffer: Buffer };
@@ -33,6 +33,45 @@ async function writeAtomically(outputDir: string, outputs: Output[]) {
   }
 }
 
+export async function renderSingleResume({
+  variant,
+  data = career,
+  files = fontFiles,
+  allowCustomId = false,
+}: {
+  variant: ResumeVariant;
+  data?: Career;
+  files?: typeof fontFiles;
+  allowCustomId?: boolean;
+}): Promise<{ buffer: Buffer; report: ResumeReport }> {
+  validateVariant(data, variant, { allowCustomId });
+  const fonts = await loadFonts(files);
+  const renderer = new PdfRenderer();
+  try {
+    const marginPx = pointToCssPixel(theme.margin);
+    const buffer = Buffer.from(await renderer.render(<ResumeDocument variant={variant} data={data} />, {
+      size: "a4",
+      margin: { top: marginPx, right: marginPx, bottom: marginPx, left: marginPx },
+      fonts,
+      fontFamilies: [theme.fonts.body],
+      lang: "en",
+      metadata: {
+        title: `${data.name} — ${variant.title}`,
+        description: `${variant.label} resume`,
+        authors: [data.name],
+        creator: "pdfcn / Takumi · scripts/generate-resumes.tsx",
+        creationDate: data.updatedAt,
+      },
+      tagged: true,
+      outline: true,
+    }));
+    const report = await inspectResume(buffer, data, variant);
+    return { buffer, report };
+  } finally {
+    renderer.free();
+  }
+}
+
 // Dependency inputs are explicit so regressions can use isolated fixtures, never
 // mutate canonical data/fonts, and assert that failures leave outputs untouched.
 export async function generateResumes({
@@ -48,17 +87,16 @@ export async function generateResumes({
   const fonts = await loadFonts(files);
   const renderer = new PdfRenderer();
   const outputs: Output[] = [];
-  const reports = [];
+  const reports: ResumeReport[] = [];
+  const marginPx = pointToCssPixel(theme.margin);
   try {
     for (const variant of variants) {
       const buffer = Buffer.from(await renderer.render(<ResumeDocument variant={variant} data={data} />, {
         size: "a4",
-        margin: {
-          top: pointToCssPixel(theme.margin), right: pointToCssPixel(theme.margin),
-          bottom: pointToCssPixel(theme.bottomMargin), left: pointToCssPixel(theme.margin),
-        },
-        fonts, fontFamilies: [theme.fonts.body], lang: "en",
-        footer: <ResumeFooter variant={variant} data={data} />,
+        margin: { top: marginPx, right: marginPx, bottom: marginPx, left: marginPx },
+        fonts,
+        fontFamilies: [theme.fonts.body],
+        lang: "en",
         metadata: {
           title: `${data.name} — ${variant.title}`,
           description: `${variant.label} resume`,
@@ -66,7 +104,8 @@ export async function generateResumes({
           creator: "pdfcn / Takumi · scripts/generate-resumes.tsx",
           creationDate: data.updatedAt,
         },
-        tagged: true, outline: true,
+        tagged: true,
+        outline: true,
       }));
       reports.push(await inspectResume(buffer, data, variant));
       outputs.push({ id: variant.id, buffer });

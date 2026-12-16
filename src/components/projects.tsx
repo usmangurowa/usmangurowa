@@ -1,4 +1,4 @@
-import type { LinkKind, Project, Skill } from "@/data/profile";
+import type { CaseStudy, LinkKind, Project, Skill } from "@/data/profile";
 import { Icon } from "./icons";
 import { SkillIcon } from "./skill-icon";
 
@@ -7,38 +7,44 @@ const LINK_ICON: Record<LinkKind, (p: React.SVGProps<SVGSVGElement>) => JSX.Elem
   appstore: Icon.apple,
   playstore: Icon.play,
   github: Icon.github,
+  video: Icon.video,
 };
 
-export function Projects({ projects }: { projects: readonly Project[] }) {
+export function CaseStudies({ studies }: { studies: readonly CaseStudy[] }) {
   return (
     <ul className="works">
-      {projects.map((p) => (
-        <li key={p.id} className="work">
+      {studies.map((study) => (
+        <li key={study.id} className="work">
           <div className="work-head">
-            <h3>{p.name}</h3>
-            <span className="work-when">{p.when}</span>
+            <h3>{study.name}</h3>
+            <span className="work-category">{study.category}</span>
+            <span className="work-when">{study.when}</span>
           </div>
-          <p>{p.blurb}</p>
+          <p>{study.blurb}</p>
           <p className="project-stack">
-            <span className="ink">Built with:</span> {p.stack.join(", ")}
+            <span className="ink">Stack:</span> {study.stack.join(", ")}
           </p>
-          {p.story ? (
-            <dl className="project-story">
-              {p.story.map((item) => (
-                <div key={item.label}>
-                  <dt>{item.label}</dt>
-                  <dd>{item.text}</dd>
-                </div>
-              ))}
-            </dl>
-          ) : null}
+          <dl className="project-story">
+            {study.story.map((item) => (
+              <div key={item.label}>
+                <dt>{item.label}</dt>
+                <dd>{item.text}</dd>
+              </div>
+            ))}
+          </dl>
           <div className="ctas">
-            {p.links.map((l) => {
-              const I = LINK_ICON[l.kind];
+            {study.demoUrl ? (
+              <a className="cta" href={study.demoUrl} target="_blank" rel="noopener noreferrer">
+                <Icon.video className="i" aria-hidden="true" />
+                <span>Watch 90s walkthrough</span>
+              </a>
+            ) : null}
+            {study.links.map((link) => {
+              const I = LINK_ICON[link.kind];
               return (
-                <a key={l.href} className="cta" href={l.href} target="_blank" rel="noopener noreferrer">
+                <a key={link.href} className="cta" href={link.href} target="_blank" rel="noopener noreferrer">
                   <I className="i" aria-hidden="true" />
-                  <span>{l.label}</span>
+                  <span>{link.label}</span>
                 </a>
               );
             })}
@@ -46,6 +52,39 @@ export function Projects({ projects }: { projects: readonly Project[] }) {
         </li>
       ))}
     </ul>
+  );
+}
+
+export function ProjectArchive({ projects }: { projects: readonly Project[] }) {
+  return (
+    <details className="archive">
+      <summary>More shipped products ({projects.length})</summary>
+      <ul className="ledger archive-list">
+        {projects.map((project) => {
+          const primaryLink = project.links[0];
+          return (
+            <li key={project.id} className="row job">
+              <span className="row-name">
+                <span>
+                  {primaryLink ? (
+                    <a className="ink" href={primaryLink.href} target="_blank" rel="noopener noreferrer">
+                      {project.name}
+                    </a>
+                  ) : (
+                    <span className="ink">{project.name}</span>
+                  )}
+                </span>
+              </span>
+              <span className="leader" aria-hidden="true" />
+              <span className="row-figure">{project.when}</span>
+              <span className="note">
+                {project.blurb} <span className="archive-stack">({project.stack.join(", ")})</span>
+              </span>
+            </li>
+          );
+        })}
+      </ul>
+    </details>
   );
 }
 

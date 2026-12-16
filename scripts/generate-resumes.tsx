@@ -10,9 +10,15 @@ async function main() {
   const outputDir = fileURLToPath(new URL("../public/resume/", import.meta.url));
   const reports = await generateResumes({ outputDir, check });
   for (const report of reports) {
-    console.log(`${report.id}: ${report.pages} A4 pages; minimum ${report.minSize.toFixed(1)}pt; ${report.links} live links`);
+    console.log(
+      `${report.id}: ${report.pages} A4 page (${report.fillPercent}% height); min ${report.minSize.toFixed(1)}pt; ${report.links} live links`,
+    );
   }
-  console.log(check ? `Checked ${reports.length} resume PDFs; all are current.` : `Generated ${reports.length} resume PDFs in public/resume.`);
+  console.log(
+    check
+      ? `Checked ${reports.length} 1-page resume PDFs; all are current.`
+      : `Generated ${reports.length} 1-page resume PDFs in public/resume.`,
+  );
 }
 
 main().catch((error) => {

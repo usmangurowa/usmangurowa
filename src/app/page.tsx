@@ -2,7 +2,7 @@ import { Contributions } from "@/components/contributions";
 import { Footer } from "@/components/footer";
 import { Ledger, WorkLedger } from "@/components/ledger";
 import { Lede, Masthead } from "@/components/masthead";
-import { Projects, Skills } from "@/components/projects";
+import { CaseStudies, ProjectArchive, Skills } from "@/components/projects";
 import { profile } from "@/data/profile";
 
 const jsonLd = {
@@ -19,7 +19,7 @@ const jsonLd = {
       "@type": "ProfilePage",
       "@id": `${profile.url}/#profile`,
       url: profile.url,
-      name: `${profile.name}, ${profile.title.toLowerCase()}`,
+      name: `${profile.name}, ${profile.title}`,
       isPartOf: { "@id": `${profile.url}/#website` },
       mainEntity: { "@id": `${profile.url}/#person` },
     },
@@ -36,7 +36,7 @@ const jsonLd = {
       },
       description: profile.description,
       email: `mailto:${profile.email}`,
-      homeLocation: { "@type": "Place", name: profile.location },
+      homeLocation: { "@type": "Place", name: profile.locationShort },
       sameAs: Object.values(profile.socials),
       knowsAbout: profile.skills.flatMap((g) => g.items.map((s) => s.name)),
     },
@@ -56,19 +56,20 @@ export default function Page() {
 
       <Contributions />
 
+      <section className="section" aria-labelledby="case-studies">
+        <h2 id="case-studies">Selected Case Studies</h2>
+        <CaseStudies studies={profile.caseStudies} />
+        <ProjectArchive projects={profile.archivedProjects} />
+      </section>
+
       <section className="section" aria-labelledby="work">
-        <h2 id="work">Work</h2>
+        <h2 id="work">Experience</h2>
         <WorkLedger jobs={profile.work} />
       </section>
 
       <section className="section" aria-labelledby="skills">
-        <h2 id="skills">Skills</h2>
+        <h2 id="skills">Technical Stack</h2>
         <Skills groups={profile.skills} />
-      </section>
-
-      <section className="section" aria-labelledby="projects">
-        <h2 id="projects">Projects</h2>
-        <Projects projects={profile.projects} />
       </section>
 
       <section className="section" aria-labelledby="recognition">

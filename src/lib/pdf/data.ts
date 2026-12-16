@@ -1,16 +1,87 @@
 import { career } from "../../data/career";
-import { resumes, type ResumeVariant } from "../../data/resumes";
+import { resumes, type ResumeBulletRef, type ResumeVariant } from "../../data/resumes";
 
 export type Career = typeof career;
-export const variantIds = ["general", "backend", "frontend", "mobile"] as const;
-export const formatEnd = (end: string) => end === "Now" ? "Present" : end;
+export const variantIds = ["product", "ai", "mobile"] as const;
+export const formatEnd = (end: string) => (end === "Now" ? "Present" : end);
 export const dateRange = (start: string, end: string) => `${start} – ${formatEnd(end)}`;
 
-export function bulletText(job: Career["work"][number], id: string): string {
-  // `satisfies` preserves the canonical data's inferred union of bullet keys.
-  const value = Object.entries(job.bullets).find(([key]) => key === id)?.[1];
-  if (typeof value !== "string") throw new Error(`Missing bullet ${job.id}/${id}`);
+export function bulletText(job: Career["work"][number], ref: ResumeBulletRef): string {
+  if (typeof ref === "object" && ref !== null) {
+    if (!ref.text.trim()) throw new Error(`Empty inline bullet in ${job.id}`);
+    return ref.text;
+  }
+  const value = Object.entries(job.bullets).find(([key]) => key === ref)?.[1];
+  if (typeof value !== "string") throw new Error(`Missing bullet ${job.id}/${ref}`);
   return value;
+}
+
+export function featuredJobs(data: Career, variant: ResumeVariant) {
+  return variant.featuredWork.map((id) => {
+    const job = data.work.find((item) => item.id === id);
+    if (!job) throw new Error(`Missing featured work ${variant.id}/${id}`);
+    return job;
+  });
+}
+
+export function selectedProjects(data: Career, variant: ResumeVariant) {
+  return variant.projects.map((id) => {
+    const project = data.projects.find((item) => item.id === id);
+    if (!project) throw new Error(`Missing project ${variant.id}/${id}`);
+    return project;
+  });
+}
+
+export function validateVariant(
+  data: Career,
+  variant: ResumeVariant,
+  { allowCustomId = false }: { allowCustomId?: boolean } = {},
+) {
+  if (!variant.id || !/^[a-z0-9-]+$/.test(variant.id)) {
+    throw new Error(`Invalid resume id: ${variant.id}`);
+  }
+  if (!allowCustomId && !variantIds.some((id) => id === variant.id)) {
+    throw new Error(`Unknown resume id: ${variant.id}`);
+  }
+  if (!variant.title || !variant.summary || !Array.isArray(variant.skills) || variant.skills.length === 0) {
+    throw new Error(`Incomplete resume variant: ${variant.id}`);
+  }
+  const workById = new Map(data.work.map((job) => [job.id, job]));
+  if (!Array.isArray(variant.featuredWork) || variant.featuredWork.length === 0
+    || new Set(variant.featuredWork).size !== variant.featuredWork.length) {
+    throw new Error(`Empty or duplicate featuredWork in ${variant.id}`);
+  }
+  for (const jobId of variant.featuredWork) {
+    const job = workById.get(jobId);
+    if (!job) throw new Error(`Unknown featured work ${variant.id}/${jobId}`);
+    const selected = variant.bullets[jobId];
+    if (!Array.isArray(selected)) {
+      throw new Error(`Missing bullet selection for ${variant.id}/${jobId}`);
+    }
+    const seenRefs = new Set<string>();
+    for (const ref of selected) {
+      const key = typeof ref === "string" ? `key:${ref}` : `text:${ref?.text ?? ""}`;
+      if (seenRefs.has(key)) {
+        throw new Error(`Invalid bullet selection for ${variant.id}/${jobId}`);
+      }
+      seenRefs.add(key);
+      // Throws if key is absent or inline text is blank.
+      bulletText(job, ref);
+    }
+  }
+  for (const key of Object.keys(variant.bullets)) {
+    if (!workById.has(key)) {
+      throw new Error(`Unknown work id in bullets for ${variant.id}: ${key}`);
+    }
+  }
+  if (!Array.isArray(variant.projects) || variant.projects.length === 0
+    || new Set(variant.projects).size !== variant.projects.length) {
+    throw new Error(`Empty or duplicate project selection in ${variant.id}`);
+  }
+  const projectIds = new Set(data.projects.map((project) => project.id));
+  for (const id of variant.projects) {
+    if (!projectIds.has(id)) throw new Error(`Missing project ${variant.id}/${id}`);
+  }
 }
 
 export function validateData(data: Career = career, variants: ResumeVariant[] = resumes) {
@@ -40,84 +111,69 @@ export function validateData(data: Career = career, variants: ResumeVariant[] = 
   }
   const seen = new Set<string>();
   for (const variant of variants) {
-    if (!variant.id || !/^[a-z0-9-]+$/.test(variant.id) || seen.has(variant.id)) {
+    if (seen.has(variant.id)) {
       throw new Error(`Invalid or duplicate resume id: ${variant.id}`);
     }
-    if (!variantIds.some((id) => id === variant.id)) {
-      throw new Error(`Unknown resume id: ${variant.id}`);
-    }
     seen.add(variant.id);
-    if (!variant.title || !variant.summary || !Array.isArray(variant.skills)) {
-      throw new Error(`Incomplete resume variant: ${variant.id}`);
-    }
-    const selectedWorkIds = Object.keys(variant.bullets);
-    if (selectedWorkIds.length !== workIds.size || selectedWorkIds.some((id) => !workIds.has(id))) {
-      throw new Error(`Resume ${variant.id} must select every work entry exactly once`);
-    }
-    for (const job of data.work) {
-      const selected = variant.bullets[job.id];
-      if (!Array.isArray(selected) || new Set(selected).size !== selected.length) {
-        throw new Error(`Invalid bullet selection for ${variant.id}/${job.id}`);
-      }
-      for (const bulletId of selected) {
-        if (!Object.entries(job.bullets).some(([id, text]) => id === bulletId && typeof text === "string")) {
-          throw new Error(`Missing bullet ${variant.id}/${job.id}/${bulletId}`);
-        }
-      }
-    }
-    if (!Array.isArray(variant.projects) || variant.projects.length === 0
-      || new Set(variant.projects).size !== variant.projects.length) {
-      throw new Error(`Empty or duplicate project selection in ${variant.id}`);
-    }
-    for (const id of variant.projects) {
-      if (!projectIds.has(id)) throw new Error(`Missing project ${variant.id}/${id}`);
-    }
+    validateVariant(data, variant);
   }
   if (variants.length !== variantIds.length) {
-    throw new Error(`Expected four resume variants, found ${variants.length}`);
+    throw new Error(`Expected three resume variants, found ${variants.length}`);
   }
 }
 
-export function selectedProjects(data: Career, variant: ResumeVariant) {
-  return variant.projects.map((id) => {
-    const project = data.projects.find((item) => item.id === id);
-    if (!project) throw new Error(`Missing project ${variant.id}/${id}`);
-    return project;
-  });
-}
-
-// Ordered content contract, independent of the document's layout. Notes/stories
-// are not selected responsibility bullets; education notes are printed in full.
+// Ordered content contract, independent of the document's layout.
 export function expectedContent(data: Career, variant: ResumeVariant): string[] {
+  const jobs = featuredJobs(data, variant);
   return [
-    data.name, variant.title, data.email, data.phone, data.location,
-    data.url.replace(/^https?:\/\//, ""), "GitHub", "LinkedIn",
-    "Summary", variant.summary, "Skills",
+    data.name,
+    variant.title,
+    data.email,
+    data.phone,
+    data.location,
+    data.url.replace(/^https?:\/\//, ""),
+    "GitHub",
+    "LinkedIn",
+    "Summary",
+    variant.summary,
+    "Technical Skills",
     ...variant.skills.flatMap((group) => [group.label, ...group.items]),
     "Experience",
-    ...data.work.flatMap((job) => [
-      job.role, job.company, dateRange(job.start, job.end),
-      ...variant.bullets[job.id].map((id) => bulletText(job, id)),
+    ...jobs.flatMap((job) => [
+      job.role,
+      job.company,
+      dateRange(job.start, job.end),
+      ...(variant.bullets[job.id] ?? []).map((ref) => bulletText(job, ref)),
     ]),
-    "Selected projects",
+    ...(variant.earlierExperience ? ["Earlier experience:", variant.earlierExperience] : []),
+    "Selected Projects",
     ...selectedProjects(data, variant).flatMap((project) => [
-      project.name, project.when, ...project.links.map((link) => link.label),
-      project.blurb, "Stack:", ...project.stack,
+      project.name,
+      project.when,
+      ...project.links.map((link) => link.label),
+      project.blurb,
+      "Stack:",
+      ...project.stack,
     ]),
-    "Education",
+    "Education & Recognition",
     ...data.education.flatMap((item) => [
-      item.name, dateRange(item.start, item.end), item.detail, ...(item.note ? [item.note] : []),
+      item.name,
+      item.detail,
+      dateRange(item.start, item.end),
     ]),
-    "Recognition", data.award,
+    data.award,
   ];
 }
 
 export function expectedLinks(data: Career, variant: ResumeVariant): string[] {
   return [
-    `mailto:${data.email}`, `tel:${data.phone.replaceAll(" ", "")}`,
-    data.url, data.socials.github, data.socials.linkedin,
-    ...data.work.flatMap((job) => job.href ? [job.href] : []),
+    `mailto:${data.email}`,
+    `tel:${data.phone.replaceAll(" ", "")}`,
+    data.url,
+    data.socials.github,
+    data.socials.linkedin,
+    ...featuredJobs(data, variant).flatMap((job) => (job.href ? [job.href] : [])),
     ...selectedProjects(data, variant).flatMap((project) => project.links.map((link) => link.href)),
-    ...data.education.flatMap((item) => item.href ? [item.href] : []),
+    ...data.education.flatMap((item) => (item.href ? [item.href] : [])),
   ];
 }
