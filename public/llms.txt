@@ -2,11 +2,11 @@
 
 ## About
 
-Software engineer building mobile, web and desktop products.
+Software engineer building products, AI workflows and integrations across mobile, web and desktop.
 
-I'm currently a Software Engineer at [Levenza](https://levenza.com/), working on desktop experiences, backend services and AI-agent integrations.
+I'm currently building [WispKit](https://wispkit.io), a platform for setting up and running Wi-Fi hotspot and WISP businesses on MikroTik routers, and I'm open to new engineering roles and consulting.
 
-I've built and released apps as the sole mobile developer at Goalr and Scrim, led front-end development at Brimble, and worked across mobile and web at Yusra and Chimoney.
+Most recently, I was a Software Engineer at [Levenza](https://levenza.com/), working on desktop experiences, backend services and AI-agent integrations. Before that, I built and released apps as the sole mobile developer at Goalr and Scrim, led front-end development at Brimble, and worked across mobile and web at Yusra and Chimoney.
 
 At GenzTechies, I build community tools, mentor developers and help organize hackathons.
 
@@ -25,7 +25,8 @@ At GenzTechies, I build community tools, mentor developers and help organize hac
 
 ## Work
 
-- **Levenza** — Software Engineer (Mar 2025 – Now). Build desktop features and backend services for an AI platform that automates administrative work. My contributions include conversational interfaces, device-session management, email-attachment processing, and improving the reliability and monitoring of agent workflows.
+- **WispKit** — Founder & software engineer (2026 – Now). Building a platform for setting up, monitoring and running Wi-Fi hotspot and WISP businesses on MikroTik routers across web, mobile and desktop.
+- **Levenza** — Software Engineer (Mar 2025 – Dec 2026). Built desktop features and backend services for an AI platform that automates administrative work. Contributed to conversational interfaces, device-session management, email-attachment processing, and improving the reliability and monitoring of agent workflows.
 - **GenzTechies** — Software engineering lead (Aug 2022 – Now). Build the community's web applications, mentor developers and help organize hackathons.
 - **Brimble** — Software engineer (Aug 2022 – Early 2025). Led front-end development for a web hosting platform, including authentication and third-party integrations.
 - **Yusra** — Software engineer (Mar 2024 – Dec 2024). Built and shipped the mobile and web applications for a brand-wallet shopping and rewards product.
@@ -39,6 +40,15 @@ At GenzTechies, I build community tools, mentor developers and help organize hac
 - **BuildBrothers** — Software engineer intern (2021 – 2022). Started my career at BuildBrothers' BuildSpace hub, building web applications and learning production software development.
 
 ## Projects
+
+### WispKit (2026 – Present)
+
+[WispKit](https://wispkit.io): A platform for setting up, monitoring and running Wi-Fi hotspot and WISP businesses on MikroTik routers.
+Built with: TypeScript, React Native, Expo, Next.js, MikroTik RouterOS.
+My role: Founder and sole engineer, designing and building the product across web, mobile, desktop and router automation.
+What I built: Automated RouterOS provisioning, remote management behind mobile networks or Starlink without a public IP, printable voucher batches and online payments, plus real-time access-point alerts via email and Telegram.
+Shipped: Live at wispkit.io and released on Google Play.
+On [Google Play](https://play.google.com/store/apps/details?id=io.wispkit.app).
 
 ### Goalr (2023 – 2024)
 

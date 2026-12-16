@@ -34,13 +34,16 @@ export const profile = {
   url: career.url,
   location: career.location,
   title: "Software engineer",
-  standfirst: "Software engineer building mobile, web and desktop products.",
+  standfirst: "Software engineer building products, AI workflows and integrations across mobile, web and desktop.",
   description:
-    "Usman Hassan is a Software Engineer at Levenza, building desktop experiences, backend services and AI-agent integrations, with experience shipping mobile and web products.",
+    "Usman Hassan is a software engineer building products, AI workflows and integrations across mobile, web and desktop — currently building WispKit, previously at Levenza, and open to new engineering roles and consulting.",
   currentRole: career.work[0],
-  currentFocus: "working on desktop experiences, backend services and AI-agent integrations.",
+  currentFocus:
+    "a platform for setting up and running Wi-Fi hotspot and WISP businesses on MikroTik routers, and I'm open to new engineering roles and consulting.",
+  previousRole: career.work[1],
+  previousFocus: "working on desktop experiences, backend services and AI-agent integrations.",
   bio: [
-    "I've built and released apps as the sole mobile developer at Goalr and Scrim, led front-end development at Brimble, and worked across mobile and web at Yusra and Chimoney.",
+    "Before that, I built and released apps as the sole mobile developer at Goalr and Scrim, led front-end development at Brimble, and worked across mobile and web at Yusra and Chimoney.",
     "At GenzTechies, I build community tools, mentor developers and help organize hackathons.",
   ],
   email: career.email,

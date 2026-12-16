@@ -23,7 +23,7 @@ export type CareerJob = {
 // Dates and existing titles follow the portfolio; additional roles were confirmed
 // against the supplied CVs. Aviato has no supported responsibility bullets yet.
 export const career = {
-  updatedAt: "2026-09-11",
+  updatedAt: "2026-12-15",
   name: "Usman Hassan",
   handle: "usmangurowa",
   url: "https://usmangurowa.dev",
@@ -37,13 +37,27 @@ export const career = {
   },
   work: [
     {
+      id: "wispkit",
+      role: "Founder & software engineer",
+      company: "WispKit",
+      href: "https://wispkit.io",
+      start: "2026",
+      end: "Now",
+      note: "Building a platform for setting up, monitoring and running Wi-Fi hotspot and WISP businesses on MikroTik routers across web, mobile and desktop.",
+      bullets: {
+        platform: "Building a cross-platform product across web, mobile and desktop for setting up, monitoring and running Wi-Fi hotspot and WISP businesses on MikroTik routers.",
+        networking: "Built automated MikroTik RouterOS provisioning, remote router management behind NAT/Starlink, printable voucher and online payment flows, and email/Telegram outage alerts.",
+        mobile: "Built and shipped the WispKit Android app on Google Play for managing routers, hotspots, vouchers and customer usage.",
+      },
+    },
+    {
       id: "levenza",
       role: "Software Engineer",
       company: "Levenza",
       href: "https://levenza.com/",
       start: "Mar 2025",
-      end: "Now",
-      note: "Build desktop features and backend services for an AI platform that automates administrative work. My contributions include conversational interfaces, device-session management, email-attachment processing, and improving the reliability and monitoring of agent workflows.",
+      end: "Dec 2026",
+      note: "Built desktop features and backend services for an AI platform that automates administrative work. Contributed to conversational interfaces, device-session management, email-attachment processing, and improving the reliability and monitoring of agent workflows.",
       bullets: {
         desktop: "Built interactive desktop chat and conversation-management features, connecting interfaces to backend APIs and agent workflows.",
         sessions: "Implemented device-session management across settings interfaces and backend APIs, including individual and bulk device sign-out.",
@@ -188,6 +202,22 @@ export const career = {
     },
   ] satisfies CareerJob[],
   projects: [
+    {
+      id: "wispkit",
+      name: "WispKit",
+      when: "2026 - Present",
+      blurb: "A platform for setting up, monitoring and running Wi-Fi hotspot and WISP businesses on MikroTik routers.",
+      stack: ["TypeScript", "React Native", "Expo", "Next.js", "MikroTik RouterOS"],
+      story: [
+        { label: "My role", text: "Founder and sole engineer, designing and building the product across web, mobile, desktop and router automation." },
+        { label: "What I built", text: "Automated RouterOS provisioning, remote management behind mobile networks or Starlink without a public IP, printable voucher batches and online payments, plus real-time access-point alerts via email and Telegram." },
+        { label: "Shipped", text: "Live at wispkit.io and released on Google Play." },
+      ],
+      links: [
+        { label: "wispkit.io", href: "https://wispkit.io", kind: "web" },
+        { label: "Google Play", href: "https://play.google.com/store/apps/details?id=io.wispkit.app", kind: "playstore" },
+      ],
+    },
     {
       id: "goalr",
       name: "Goalr",

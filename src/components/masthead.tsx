@@ -55,11 +55,16 @@ export function Lede() {
   return (
     <>
       <p className="lede">
-        I&apos;m currently a {profile.currentRole.role} at{" "}
+        I&apos;m currently building{" "}
         <a href={profile.currentRole.href} target="_blank" rel="noopener noreferrer">{profile.currentRole.company}</a>,{" "}
         {profile.currentFocus}
       </p>
-      {profile.bio.map((paragraph) => <p className="lede" key={paragraph}>{paragraph}</p>)}
+      <p className="lede">
+        Most recently, I was a {profile.previousRole.role} at{" "}
+        <a href={profile.previousRole.href} target="_blank" rel="noopener noreferrer">{profile.previousRole.company}</a>,{" "}
+        {profile.previousFocus} {profile.bio[0]}
+      </p>
+      {profile.bio.slice(1).map((paragraph) => <p className="lede" key={paragraph}>{paragraph}</p>)}
       <p className="actions">
         <a className="button" href={profile.resume} download>
           <Icon.download className="i" />
