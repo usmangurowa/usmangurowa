@@ -237,7 +237,7 @@ What I've shipped:
 Open to remote Full-Stack Product or AI-Native Engineering roles — as well as scoped 30–60 day Q1 contracts.
 
 Case studies & 1-page résumés: https://usmangurowa.dev
-Email: me@usmangurowa.dev
+Email: hello@usmangurowa.dev
 
 ## GitHub 30-Second Audit Checklist
 

@@ -42,7 +42,7 @@ export const career = {
   url: "https://usmangurowa.dev",
   location: "Abuja, Nigeria (Remote · EMEA/Global)",
   locationShort: "Abuja, Nigeria",
-  email: "me@usmangurowa.dev",
+  email: "hello@usmangurowa.dev",
   phone: "+234 813 922 3164",
   socials: {
     x: "https://x.com/usmangurowa",

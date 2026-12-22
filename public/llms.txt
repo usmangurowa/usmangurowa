@@ -14,7 +14,7 @@ Most recently, I was a Software Engineer at [Levenza](https://levenza.com/), bui
 - [X (Twitter)](https://x.com/usmangurowa)
 - [GitHub](https://github.com/usmangurowa)
 - [LinkedIn](https://linkedin.com/in/usmangurowa)
-- [Email](mailto:me@usmangurowa.dev)
+- [Email](mailto:hello@usmangurowa.dev)
 - [All résumés (1-page ATS PDFs)](https://usmangurowa.dev/resume)
 - [Full-Stack Product Engineer résumé (PDF)](https://usmangurowa.dev/resume/product.pdf)
 - [AI-Native Full-Stack Engineer résumé (PDF)](https://usmangurowa.dev/resume/ai.pdf)
@@ -97,4 +97,4 @@ Shipped: Released to iOS and Android; Scrim's Google Play listing transitioned d
 
 ## Contact
 
-For remote full-stack product or AI-native engineering roles, or scoped 30–60 day contracts, email [me@usmangurowa.dev](mailto:me@usmangurowa.dev).
+For remote full-stack product or AI-native engineering roles, or scoped 30–60 day contracts, email [hello@usmangurowa.dev](mailto:hello@usmangurowa.dev).
