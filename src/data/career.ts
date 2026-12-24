@@ -36,7 +36,7 @@ export type CareerJob = {
 
 // Canonical career data shared across the portfolio, llms.txt, and 1-page ATS PDFs.
 export const career = {
-  updatedAt: "2026-12-16",
+  updatedAt: "2026-12-24",
   name: "Usman Hassan",
   handle: "usmangurowa",
   url: "https://usmangurowa.dev",
@@ -55,14 +55,14 @@ export const career = {
       role: "Founder & Full-Stack Engineer",
       company: "WispKit",
       href: "https://wispkit.io",
-      start: "2026",
+      start: "Sep 2026",
       end: "Now",
-      note: "Architected and shipped a cross-platform SaaS and Android app for setting up, monitoring, and operating Wi-Fi hotspot and WISP businesses on MikroTik routers.",
+      note: "Built and shipped a web and Android app that helps Wi-Fi hotspot and small internet-provider businesses set up, monitor, and run their MikroTik networks.",
       bullets: {
         platform:
-          "Architected and launched WispKit across web, mobile, and desktop with TypeScript, Next.js, React Native, and Expo, unifying MikroTik hotspot and WISP operations in one platform.",
+          "Built and launched WispKit across web, mobile, and desktop with TypeScript, Next.js, React Native, and Expo, so operators run their whole Wi-Fi business from one app.",
         networking:
-          "Engineered automated RouterOS provisioning, NAT/Starlink-tolerant remote router management without public IPs, printable voucher batches, online payment flows, and email/Telegram outage alerts.",
+          "Built one-click MikroTik router setup, remote management that works even on Starlink or mobile internet with no fixed IP, printable Wi-Fi vouchers, online payments, and email/Telegram outage alerts.",
         mobile:
           "Built and shipped the WispKit Android app on Google Play with React Native and Expo so operators can manage routers, hotspots, vouchers, and customer usage from the field.",
       },
@@ -74,16 +74,16 @@ export const career = {
       href: "https://levenza.com/",
       start: "Mar 2025",
       end: "Dec 2026",
-      note: "Engineered desktop interfaces, backend services, and AI-agent workflows for an administrative automation platform spanning Slack, Microsoft Teams, and multi-device session security.",
+      note: "Built desktop app features, backend services, and AI-agent features for an enterprise AI assistant used inside Slack and Microsoft Teams.",
       bullets: {
         attachments:
-          "Extended production AI-agent workflows to ingest and process email attachments (PDFs, images, meeting invitations) across Slack and Microsoft Teams integrations, automating multi-step admin tasks.",
+          "Taught the production AI agent to read and act on email attachments (PDFs, images, meeting invites) in Slack and Microsoft Teams, automating multi-step admin tasks for enterprise users.",
         reliability:
-          "Hardened AI-agent production reliability by shipping structured failure telemetry, integration test suites, and deterministic workflow-replay coverage to surface and reproduce regressions early.",
+          "Made the AI agent more reliable by adding failure monitoring, integration tests, and replay tests that recreate past failures, so bugs were caught before customers hit them.",
         desktop:
-          "Built interactive desktop conversational and thread-management surfaces wired to backend APIs and agent workflows, unifying multi-step AI execution in a single client.",
+          "Built the desktop chat and conversation screens connected to the backend and AI agent, so users could run multi-step AI tasks from one app.",
         sessions:
-          "Implemented full-stack device-session management across settings UI and backend APIs with individual and bulk remote sign-out to tighten multi-device account security.",
+          "Built device management end to end (settings screen and backend) so users can see their signed-in devices and sign out of one or all of them remotely.",
       },
     },
     {
@@ -106,14 +106,14 @@ export const career = {
       role: "Software Engineer",
       company: "Brimble",
       href: "https://brimble.io",
-      start: "Aug 2022",
-      end: "Early 2025",
-      note: "Owned customer-facing web application architecture for a cloud hosting platform, including authentication, validation, and GitHub/Google/Firebase integrations.",
+      start: "Jul 2022",
+      end: "2025",
+      note: "Owned the customer web app for a cloud hosting platform, including sign-in, form validation, and GitHub/Google/Firebase integrations.",
       bullets: {
         delivery:
           "Owned the customer-facing web application for a cloud hosting platform in Next.js and TypeScript, streamlining project onboarding, deployment dashboards, and developer workflows.",
         integrations:
-          "Engineered authentication, schema validation, and OAuth/service integrations with GitHub, Google, and Firebase to enable direct repository deployments.",
+          "Built sign-in, form validation, and GitHub/Google/Firebase integrations so developers could deploy straight from their repositories.",
       },
     },
     {
@@ -128,22 +128,22 @@ export const career = {
         fullstack:
           "Built and shipped mobile and web applications for a brand-wallet shopping and rewards product end to end using React Native, Expo, Next.js, TypeScript, PostgreSQL, and Supabase.",
         mobile:
-          "Engineered React Native and Expo shopping flows covering store discovery, brand wallets, and loyalty rewards, unifying merchant catalogs and balances in one app.",
+          "Built React Native and Expo shopping flows for finding stores, brand wallets, and loyalty rewards, with every store's products and balances in one app.",
         web:
-          "Built the companion Next.js and TypeScript web application alongside PostgreSQL/Supabase data models to maintain feature parity across platforms.",
+          "Built the companion Next.js and TypeScript web app on PostgreSQL/Supabase, with the same features as the mobile app.",
       },
     },
     {
       id: "terrahaptix",
-      role: "Hardware Engineering Intern",
+      role: "Hardware Engineering Intern (Industrial Training)",
       company: "Terrahaptix",
       href: "https://terrahaptix.com",
       start: "Sep 2024",
       end: "Dec 2024",
-      note: "Assembled, tested, and maintained autonomous drones during a hardware engineering internship.",
+      note: "Student industrial training placement (SIWES) for my Computer Science degree, assembling, testing, and maintaining autonomous drones.",
       bullets: {
         hardware:
-          "Assembled, tested, and maintained autonomous drones during a hardware engineering internship.",
+          "Assembled, tested, and maintained autonomous drones alongside the hardware engineering team during a student industrial training (SIWES) placement.",
       },
     },
     {
@@ -153,12 +153,12 @@ export const career = {
       href: "https://chimoney.io",
       start: "Mar 2024",
       end: "Jun 2024",
-      note: "Shipped payments, wallets, and global payout features across Chimoney's mobile and web products in an agile engineering team.",
+      note: "Shipped payments, wallets, and global payout features across Chimoney's mobile and web apps.",
       bullets: {
         payments:
-          "Shipped multi-channel payments, digital wallet, and global payout features across mobile and web apps within an agile product engineering team.",
+          "Shipped payments, digital wallet, and global payout features across Chimoney's mobile and web apps.",
         collaboration:
-          "Delivered iterative payment-flow releases across web and mobile clients in close coordination with backend and product engineers.",
+          "Released regular payment improvements across web and mobile, working closely with backend and product engineers.",
       },
     },
     {
@@ -168,12 +168,12 @@ export const career = {
       href: "https://goalr.world",
       start: "Jul 2023",
       end: "Mar 2024",
-      note: "Sole mobile engineer responsible for architecture, multi-provider health integrations, and iOS/Android releases.",
+      note: "Sole mobile engineer: built the fitness app, connected it to health and fitness trackers, and handled iOS/Android releases.",
       bullets: {
         delivery:
-          "Architected, built, and released Goalr's React Native and Expo fitness app solo to the App Store and Google Play on a tight launch timeline.",
+          "Built and released Goalr's React Native and Expo fitness app solo to the App Store and Google Play on a tight launch timeline.",
         integrations:
-          "Integrated Apple Health, Strava, Garmin, and Google Fit data pipelines to normalize walks, runs, and rides into one unified activity ledger.",
+          "Connected Apple Health, Strava, Garmin, and Google Fit so walks, runs, and rides from any device showed up in one activity feed.",
       },
     },
     {
@@ -191,33 +191,49 @@ export const career = {
       href: "https://play.google.com/store/apps/details?id=com.usescrim.app",
       start: "2022",
       end: "2023",
-      note: "Sole mobile engineer behind a rewards and payments app shipped to iOS and Android; also built web features and payment/swap API integrations.",
+      note: "Sole mobile engineer behind a rewards and payments app shipped to iOS and Android; also built web features and payment and crypto-swap integrations.",
       bullets: {
         delivery:
-          "Architected and shipped a rewards and payments app from zero to iOS and Android release using React Native, Expo, and TypeScript (listing later transitioned to Chimoney).",
+          "Built and shipped a rewards and payments app from scratch to iOS and Android using React Native, Expo, and TypeScript (the app later became Chimoney's).",
         security:
-          "Implemented wallets, biometric authentication, encrypted secure storage, push notifications, and Expo OTA updates for reliable payment releases.",
+          "Built wallets, Face ID/fingerprint sign-in, secure storage, push notifications, and instant app updates that skip app-store review.",
         integrations:
-          "Built web product features and API integrations powering payments, instant crypto swaps, and cross-border email/phone transfers.",
+          "Built web features and integrations for payments, instant crypto swaps, and sending money abroad by email or phone number.",
+      },
+    },
+    {
+      id: "figorr",
+      role: "Mobile Engineer",
+      company: "Figorr",
+      start: "Mar 2023",
+      end: "Jun 2023",
+      note: "Sole mobile engineer on an app for monitoring IoT devices, with live device updates, alarms, and dispatch flows.",
+      bullets: {
+        delivery:
+          "Built Figorr's React Native and Expo Router IoT monitoring app solo: auth, dashboard, devices, device groups, alarms, and dispatch flows.",
+        realtime:
+          "Shipped live device updates, push notifications, maps, and sensor charts, then fixed crashes and failing tests before launch.",
       },
     },
     {
       id: "earlybean",
       role: "Mobile Engineer",
       company: "EarlyBean",
-      start: "Aug 2022",
+      start: "Sep 2022",
       end: "Mar 2023",
-      note: "Sole mobile engineer for a family finance app teaching children money habits, owning client architecture and business logic.",
+      note: "Sole mobile engineer for a family finance app that teaches children money habits.",
       bullets: {
         delivery:
-          "Built the mobile client architecture and core business logic solo for a family finance and money-learning app.",
+          "Built the mobile app solo for a family finance app that teaches kids about money: parent/child sign-up, savings goals, wallet, earning money for tasks, and in-app courses.",
+        security:
+          "Built PIN and Face ID/fingerprint sign-in, secure storage, password/PIN reset, and instant app updates with React Native and Expo.",
       },
     },
     {
       id: "cykmore",
       role: "Web Software Engineer",
       company: "Cykmore",
-      start: "Aug 2022",
+      start: "Oct 2022",
       end: "Jan 2023",
       note: "Shipped Vue.js and Nuxt.js web features for recruitment software alongside a cross-functional engineering team.",
       bullets: {
@@ -245,9 +261,9 @@ export const career = {
       id: "wispkit",
       name: "WispKit",
       category: "Live SaaS & Mobile Product",
-      when: "2026 – Present",
+      when: "Sep 2026 – Present",
       blurb:
-        "End-to-end SaaS platform and Android app for provisioning, monitoring, and monetizing MikroTik Wi-Fi hotspot and WISP networks.",
+        "Web and Android app that helps Wi-Fi hotspot and small internet-provider businesses set up, monitor, and get paid on their MikroTik networks.",
       stack: [
         "TypeScript",
         "Next.js",
@@ -261,15 +277,15 @@ export const career = {
       story: [
         {
           label: "Problem",
-          text: "WISP and hotspot operators rely on brittle manual MikroTik RouterOS setups and operate behind CGNAT or Starlink without static public IPs, making remote management, billing, and outage response painful.",
+          text: "Wi-Fi hotspot and small ISP operators set up MikroTik routers by hand, and many run on Starlink or mobile internet with no fixed IP address, so managing routers remotely, billing customers, and reacting to outages is slow and painful.",
         },
         {
           label: "Architecture",
-          text: "Designed automated RouterOS provisioning, NAT-tolerant remote router management without public IPs, printable voucher batch pipelines, online payment flows, and real-time email/Telegram access-point alerting across web, mobile, and desktop.",
+          text: "One platform across web, mobile, and desktop: automatic router setup, remote management that works without a fixed IP, printable voucher batches, online payments, and instant email/Telegram alerts when an access point goes down.",
         },
         {
           label: "Key tradeoff",
-          text: "Built outbound NAT-traversal management instead of requiring per-router static IPs or manual VPN tunnels—drastically lowering operator onboarding friction while staying resilient across cellular and Starlink uplinks.",
+          text: "Had each router connect out to WispKit instead of asking operators to buy static IPs or configure VPNs, which makes onboarding far easier and keeps working on cellular and Starlink connections.",
         },
         {
           label: "Shipped",
@@ -291,7 +307,7 @@ export const career = {
       category: "AI Agent Systems & Reliability",
       when: "Mar 2025 – Dec 2026",
       blurb:
-        "Production AI platform automating administrative workflows across desktop clients, backend services, and Slack/Microsoft Teams integrations.",
+        "Enterprise AI assistant that handles admin work for teams inside Slack, Microsoft Teams, and a desktop app.",
       stack: [
         "TypeScript",
         "React",
@@ -303,19 +319,19 @@ export const career = {
       story: [
         {
           label: "Problem",
-          text: "Administrative AI agents break silently when workflows encounter unstructured email attachments (PDFs, images, calendar invites) across Slack and Teams, or when multi-device sessions drift out of sync.",
+          text: "The AI agent struggled with messy real-world inputs like PDF, image, and calendar-invite attachments in Slack and Teams, and when it failed, it often failed quietly.",
         },
         {
           label: "Architecture",
-          text: "Extended backend AI-agent pipelines to ingest and process PDFs, images, and meeting invitations across Slack and Microsoft Teams; built interactive desktop chat/conversation surfaces connected to backend APIs; shipped full-stack device-session management with single and bulk sign-out.",
+          text: "Extended the agent to read PDFs, images, and meeting invites in Slack and Teams; built the desktop chat screens on top of the backend; and shipped device management with remote sign-out.",
         },
         {
           label: "Key tradeoff",
-          text: "Invested in structured failure telemetry, integration tests, and deterministic workflow-replay coverage alongside feature shipping so non-deterministic agent failures could be reproduced and fixed before impacting customer workspaces.",
+          text: "Spent time on monitoring and tests, not just features: failure tracking, integration tests, and replay tests that recreate an agent failure exactly, so unpredictable AI bugs could be reproduced and fixed before they reached customers.",
         },
         {
           label: "Shipped",
-          text: "Production desktop surfaces, session-security APIs, and observable AI-agent workflows at levenza.com.",
+          text: "Desktop features, device security, and more reliable AI-agent workflows used by 300+ firms at levenza.com.",
         },
       ],
       links: [{ label: "levenza.com", href: "https://levenza.com/", kind: "web" }],
@@ -339,15 +355,15 @@ export const career = {
       story: [
         {
           label: "Problem",
-          text: "Cross-border payments and rewards apps demand airtight device security, dependable multi-channel payouts (email, phone, crypto), and rapid iteration without compromising wallet integrity.",
+          text: "Payments and rewards apps that move money across borders must keep users' money safe, pay out reliably by email, phone, or crypto, and still ship fixes fast.",
         },
         {
           label: "Architecture",
-          text: "Engineered Scrim's mobile app from zero to iOS and Android release—building wallet flows, biometric auth, encrypted secure storage, push notifications, and OTA updates—plus web features and payment/swap API integrations; subsequently shipped wallet and global payout features across web and mobile at Chimoney.",
+          text: "Built Scrim's mobile app from scratch to iOS and Android release (wallets, Face ID/fingerprint sign-in, secure storage, push notifications, instant app updates) plus web features and payment and crypto-swap integrations; later shipped wallet and global payout features across web and mobile at Chimoney.",
         },
         {
           label: "Key tradeoff",
-          text: "Standardized on Expo with native biometric/secure-storage primitives and OTA updates so critical payment UX fixes could ship immediately without multi-day app-store review bottlenecks.",
+          text: "Chose Expo with instant app updates so urgent payment fixes reached users the same day, instead of waiting days for app-store review.",
         },
         {
           label: "Shipped",
@@ -369,9 +385,9 @@ export const career = {
     {
       id: "wispkit",
       name: "WispKit",
-      when: "2026 – Present",
+      when: "Sep 2026 – Present",
       blurb:
-        "Cross-platform SaaS and Android app for automated MikroTik RouterOS provisioning, NAT-tolerant remote management, voucher billing, and outage alerts.",
+        "Cross-platform SaaS and Android app that automates MikroTik router setup, remote management, voucher billing, and outage alerts for Wi-Fi hotspot businesses.",
       stack: ["TypeScript", "Next.js", "React Native", "Expo", "MikroTik RouterOS"],
       links: [
         { label: "wispkit.io", href: "https://wispkit.io", kind: "web" },

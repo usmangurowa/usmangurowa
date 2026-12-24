@@ -2,11 +2,11 @@
 
 ## About
 
-Full-Stack Product Engineer (TypeScript / React / AI) shipping production web, mobile, and agentic systems end to end.
+Full-Stack Product Engineer (TypeScript / React / AI) who builds and ships web apps, mobile apps, and AI features end to end.
 
 I'm currently building [WispKit](https://wispkit.io), a multi-platform SaaS and Android app for automating MikroTik Wi-Fi hotspot and WISP networks — and I'm open to remote Full-Stack Product or AI-Native engineering roles and scoped 30–60 day contracts.
 
-Most recently, I was a Software Engineer at [Levenza](https://levenza.com/), building desktop conversational surfaces, backend APIs, device-session security, and observable AI-agent workflows across Slack and Microsoft Teams. Previously, I shipped fintech wallets, payments, and mobile apps end to end at Chimoney, Scrim, Yusra, and Goalr, and owned core web application architecture and GitHub/Google/Firebase integrations at Brimble.
+Most recently, I was a Software Engineer at [Levenza](https://levenza.com/), building desktop app features, backend services, and AI-agent features for an enterprise AI assistant used in Slack and Microsoft Teams. Previously, I shipped fintech wallets, payments, and mobile apps end to end at Chimoney, Scrim, Yusra, and Goalr, and owned core web application architecture and GitHub/Google/Firebase integrations at Brimble.
 
 ## Links
 
@@ -22,47 +22,48 @@ Most recently, I was a Software Engineer at [Levenza](https://levenza.com/), bui
 
 ## Featured Case Studies
 
-### WispKit (2026 – Present) — Live SaaS & Mobile Product
+### WispKit (Sep 2026 – Present) — Live SaaS & Mobile Product
 
-[WispKit](https://wispkit.io): End-to-end SaaS platform and Android app for provisioning, monitoring, and monetizing MikroTik Wi-Fi hotspot and WISP networks.
+[WispKit](https://wispkit.io): Web and Android app that helps Wi-Fi hotspot and small internet-provider businesses set up, monitor, and get paid on their MikroTik networks.
 Built with: TypeScript, Next.js, React Native, Expo, Node.js, PostgreSQL, MikroTik RouterOS, Telegram API.
-Problem: WISP and hotspot operators rely on brittle manual MikroTik RouterOS setups and operate behind CGNAT or Starlink without static public IPs, making remote management, billing, and outage response painful.
-Architecture: Designed automated RouterOS provisioning, NAT-tolerant remote router management without public IPs, printable voucher batch pipelines, online payment flows, and real-time email/Telegram access-point alerting across web, mobile, and desktop.
-Key tradeoff: Built outbound NAT-traversal management instead of requiring per-router static IPs or manual VPN tunnels—drastically lowering operator onboarding friction while staying resilient across cellular and Starlink uplinks.
+Problem: Wi-Fi hotspot and small ISP operators set up MikroTik routers by hand, and many run on Starlink or mobile internet with no fixed IP address, so managing routers remotely, billing customers, and reacting to outages is slow and painful.
+Architecture: One platform across web, mobile, and desktop: automatic router setup, remote management that works without a fixed IP, printable voucher batches, online payments, and instant email/Telegram alerts when an access point goes down.
+Key tradeoff: Had each router connect out to WispKit instead of asking operators to buy static IPs or configure VPNs, which makes onboarding far easier and keeps working on cellular and Starlink connections.
 Shipped: Live in production at wispkit.io and published on [Google Play](https://play.google.com/store/apps/details?id=io.wispkit.app).
 
 ### Levenza (Mar 2025 – Dec 2026) — AI Agent Systems & Reliability
 
-[Levenza](https://levenza.com/): Production AI platform automating administrative workflows across desktop clients, backend services, and Slack/Microsoft Teams integrations.
+[Levenza](https://levenza.com/): Enterprise AI assistant that handles admin work for teams inside Slack, Microsoft Teams, and a desktop app.
 Built with: TypeScript, React, Node.js, PostgreSQL, AI Agent Workflows, Slack & Teams APIs.
-Problem: Administrative AI agents break silently when workflows encounter unstructured email attachments (PDFs, images, calendar invites) across Slack and Teams, or when multi-device sessions drift out of sync.
-Architecture: Extended backend AI-agent pipelines to ingest and process PDFs, images, and meeting invitations across Slack and Microsoft Teams; built interactive desktop chat/conversation surfaces connected to backend APIs; shipped full-stack device-session management with single and bulk sign-out.
-Key tradeoff: Invested in structured failure telemetry, integration tests, and deterministic workflow-replay coverage alongside feature shipping so non-deterministic agent failures could be reproduced and fixed before impacting customer workspaces.
-Shipped: Production desktop surfaces, session-security APIs, and observable AI-agent workflows at levenza.com.
+Problem: The AI agent struggled with messy real-world inputs like PDF, image, and calendar-invite attachments in Slack and Teams, and when it failed, it often failed quietly.
+Architecture: Extended the agent to read PDFs, images, and meeting invites in Slack and Teams; built the desktop chat screens on top of the backend; and shipped device management with remote sign-out.
+Key tradeoff: Spent time on monitoring and tests, not just features: failure tracking, integration tests, and replay tests that recreate an agent failure exactly, so unpredictable AI bugs could be reproduced and fixed before they reached customers.
+Shipped: Desktop features, device security, and more reliable AI-agent workflows used by 300+ firms at levenza.com.
 
 ### Scrim & Chimoney (2022 – 2024) — Fintech Payments & Wallets
 
 [Chimoney](https://chimoney.io) / [Google Play (Scrim → Chimoney)](https://play.google.com/store/apps/details?id=com.usescrim.app): High-trust consumer and business payment apps spanning wallets, biometric security, crypto swaps, and global transfers across iOS, Android, and web.
 Built with: TypeScript, React Native, Expo, React, Firebase, Reanimated, Payments & Wallet APIs.
-Problem: Cross-border payments and rewards apps demand airtight device security, dependable multi-channel payouts (email, phone, crypto), and rapid iteration without compromising wallet integrity.
-Architecture: Engineered Scrim's mobile app from zero to iOS and Android release—building wallet flows, biometric auth, encrypted secure storage, push notifications, and OTA updates—plus web features and payment/swap API integrations; subsequently shipped wallet and global payout features across web and mobile at Chimoney.
-Key tradeoff: Standardized on Expo with native biometric/secure-storage primitives and OTA updates so critical payment UX fixes could ship immediately without multi-day app-store review bottlenecks.
+Problem: Payments and rewards apps that move money across borders must keep users' money safe, pay out reliably by email, phone, or crypto, and still ship fixes fast.
+Architecture: Built Scrim's mobile app from scratch to iOS and Android release (wallets, Face ID/fingerprint sign-in, secure storage, push notifications, instant app updates) plus web features and payment and crypto-swap integrations; later shipped wallet and global payout features across web and mobile at Chimoney.
+Key tradeoff: Chose Expo with instant app updates so urgent payment fixes reached users the same day, instead of waiting days for app-store review.
 Shipped: Released to iOS and Android; Scrim's Google Play listing transitioned directly into the Chimoney app.
 
 ## Work
 
-- **WispKit** — Founder & Full-Stack Engineer (2026 – Now). Architected and shipped a cross-platform SaaS and Android app for setting up, monitoring, and operating Wi-Fi hotspot and WISP businesses on MikroTik routers.
-- **Levenza** — Software Engineer (Mar 2025 – Dec 2026). Engineered desktop interfaces, backend services, and AI-agent workflows for an administrative automation platform spanning Slack, Microsoft Teams, and multi-device session security.
+- **WispKit** — Founder & Full-Stack Engineer (Sep 2026 – Now). Built and shipped a web and Android app that helps Wi-Fi hotspot and small internet-provider businesses set up, monitor, and run their MikroTik networks.
+- **Levenza** — Software Engineer (Mar 2025 – Dec 2026). Built desktop app features, backend services, and AI-agent features for an enterprise AI assistant used inside Slack and Microsoft Teams.
 - **GenzTechies** — Software Engineering Lead (Aug 2022 – Now). Build and maintain full-stack community web applications with Next.js and PostgreSQL, mentor engineers, and co-organize hackathons.
-- **Brimble** — Software Engineer (Aug 2022 – Early 2025). Owned customer-facing web application architecture for a cloud hosting platform, including authentication, validation, and GitHub/Google/Firebase integrations.
+- **Brimble** — Software Engineer (Jul 2022 – 2025). Owned the customer web app for a cloud hosting platform, including sign-in, form validation, and GitHub/Google/Firebase integrations.
 - **Yusra** — Software Engineer (Mar 2024 – Dec 2024). Built and shipped the full-stack mobile and web applications for a brand-wallet shopping and rewards platform using React Native, Next.js, and Supabase.
-- **Terrahaptix** — Hardware Engineering Intern (Sep 2024 – Dec 2024). Assembled, tested, and maintained autonomous drones during a hardware engineering internship.
-- **Chimoney** — Full-Stack Developer (Mar 2024 – Jun 2024). Shipped payments, wallets, and global payout features across Chimoney's mobile and web products in an agile engineering team.
-- **Goalr** — Mobile Engineer (Jul 2023 – Mar 2024). Sole mobile engineer responsible for architecture, multi-provider health integrations, and iOS/Android releases.
+- **Terrahaptix** — Hardware Engineering Intern, Industrial Training (Sep 2024 – Dec 2024). Student industrial training placement (SIWES) for my Computer Science degree, assembling, testing, and maintaining autonomous drones.
+- **Chimoney** — Full-Stack Developer (Mar 2024 – Jun 2024). Shipped payments, wallets, and global payout features across Chimoney's mobile and web apps.
+- **Goalr** — Mobile Engineer (Jul 2023 – Mar 2024). Sole mobile engineer: built the fitness app, connected it to health and fitness trackers, and handled iOS/Android releases.
 - **Aviato** — Backend Engineer (2023 – 2024).
-- **Scrim** — Mobile & Full-Stack Engineer (2022 – 2023). Sole mobile engineer behind a rewards and payments app shipped to iOS and Android; also built web features and payment/swap API integrations.
-- **EarlyBean** — Mobile Engineer (Aug 2022 – Mar 2023). Sole mobile engineer for a family finance app teaching children money habits, owning client architecture and business logic.
-- **Cykmore** — Web Software Engineer (Aug 2022 – Jan 2023). Shipped Vue.js and Nuxt.js web features for recruitment software alongside a cross-functional engineering team.
+- **Scrim** — Mobile & Full-Stack Engineer (2022 – 2023). Sole mobile engineer behind a rewards and payments app shipped to iOS and Android; also built web features and payment and crypto-swap integrations.
+- **Figorr** — Mobile Engineer (Mar 2023 – Jun 2023). Sole mobile engineer on an app for monitoring IoT devices, with live device updates, alarms, and dispatch flows.
+- **EarlyBean** — Mobile Engineer (Sep 2022 – Mar 2023). Sole mobile engineer for a family finance app that teaches children money habits.
+- **Cykmore** — Web Software Engineer (Oct 2022 – Jan 2023). Shipped Vue.js and Nuxt.js web features for recruitment software alongside a cross-functional engineering team.
 - **BuildBrothers** — Software Engineer Intern (2021 – 2022). Started shipping production web apps at BuildSpace hub, including the WhoDeySell local marketplace.
 
 ## More Shipped Products

@@ -38,15 +38,15 @@ export const profile = {
   locationShort: career.locationShort,
   title: "Full-Stack Product Engineer",
   standfirst:
-    "Full-Stack Product Engineer (TypeScript / React / AI) shipping production web, mobile, and agentic systems end to end.",
+    "Full-Stack Product Engineer (TypeScript / React / AI) who builds and ships web apps, mobile apps, and AI features end to end.",
   description:
-    "Usman Hassan is a Full-Stack Product Engineer (TypeScript, React, React Native, Node.js, AI workflows) shipping production web, mobile, and agentic systems — currently building WispKit, previously at Levenza, and open to remote engineering roles and scoped contracts.",
+    "Usman Hassan is a Full-Stack Product Engineer (TypeScript, React, React Native, Node.js, AI workflows) who builds and ships web apps, mobile apps, and AI features end to end — currently building WispKit, previously at Levenza, and open to remote engineering roles and scoped contracts.",
   currentRole: career.work[0],
   currentFocus:
     "a multi-platform SaaS and Android app for automating MikroTik Wi-Fi hotspot and WISP networks — and I'm open to remote Full-Stack Product or AI-Native engineering roles and scoped 30–60 day contracts.",
   previousRole: career.work[1],
   previousFocus:
-    "building desktop conversational surfaces, backend APIs, device-session security, and observable AI-agent workflows across Slack and Microsoft Teams.",
+    "building desktop app features, backend services, and AI-agent features for an enterprise AI assistant used in Slack and Microsoft Teams.",
   bio: [
     "Previously, I shipped fintech wallets, payments, and mobile apps end to end at Chimoney, Scrim, Yusra, and Goalr, and owned core web application architecture and GitHub/Google/Firebase integrations at Brimble.",
   ],

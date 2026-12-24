@@ -46,9 +46,9 @@ export const resumes: ResumeVariant[] = [
     label: "AI-Native Full-Stack",
     title: "AI-Native Full-Stack Engineer (TypeScript / Agent Workflows / Systems)",
     description:
-      "1-page résumé for AI-first startups and developer-tool teams — putting production AI-agent pipelines, workflow observability/replay, tool integrations, and backend reliability first.",
+      "1-page résumé for AI-first startups and developer-tool teams — leading with production AI agents, Slack/Teams integrations, monitoring and testing, and backend reliability.",
     summary:
-      "AI-Native Full-Stack Engineer shipping agentic workflows, backend services, and TypeScript products since 2021. Built attachment-processing AI agents, Slack/Teams integrations, failure telemetry, and deterministic workflow-replay coverage at Levenza; currently shipping automated RouterOS provisioning and alerts at WispKit.",
+      "AI-Native Full-Stack Engineer building AI features, backend services, and TypeScript products since 2021. At Levenza, taught a production AI agent to handle attachments in Slack/Teams and added the monitoring and replay tests that caught failures early; now building router automation and alerts at WispKit.",
     skills: [
       { label: "AI & Agents", items: ["Vercel AI SDK", "Anthropic", "Gemini", "OpenRouter", "Temporal", "Braintrust", "Workflow Replay", "Failure Telemetry"] },
       { label: "Backend & APIs", items: ["TypeScript", "Python", "Node.js", "Bun", "Hono", "PostgreSQL", "Redis", "Drizzle", "Prisma", "Better Auth"] },
@@ -65,7 +65,7 @@ export const resumes: ResumeVariant[] = [
       scrim: ["integrations"],
     },
     earlierExperience:
-      "Goalr (Mobile Engineer, 2023–2024: multi-provider health API pipelines) · GenzTechies (Engineering Lead, 2022–Present) · EarlyBean & Cykmore (2022–2023) · BuildBrothers (2021–2022)",
+      "Goalr (Mobile Engineer, 2023–2024: synced Apple Health, Strava, Garmin & Google Fit) · GenzTechies (Engineering Lead, 2022–Present) · EarlyBean & Cykmore (2022–2023) · BuildBrothers (2021–2022)",
     projects: ["kodo", "silo"],
   },
   {
