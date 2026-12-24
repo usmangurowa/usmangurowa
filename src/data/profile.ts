@@ -43,7 +43,7 @@ export const profile = {
     "Usman Hassan is a Full-Stack Product Engineer (TypeScript, React, React Native, Node.js) who builds AI-native products and agentic AI features, plus the web and mobile apps around them. Currently building WispKit, previously at Levenza, and open to remote engineering roles and scoped contracts.",
   currentRole: career.work[0],
   currentFocus:
-    "a multi-platform SaaS and Android app for automating MikroTik Wi-Fi hotspot and WISP networks — and I'm open to remote Full-Stack Product or AI-Native engineering roles and scoped 30–60 day contracts.",
+    "a multi-platform SaaS and Android app for automating MikroTik Wi-Fi hotspot and WISP networks, and I'm open to remote Full-Stack Product or AI-Native engineering roles and scoped 30–60 day contracts.",
   previousRole: career.work[1],
   previousFocus:
     "building agentic AI features, desktop app features, and backend services for an enterprise AI agent used in Slack and Microsoft Teams.",

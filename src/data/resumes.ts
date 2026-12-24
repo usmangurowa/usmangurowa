@@ -19,7 +19,7 @@ export const resumes: ResumeVariant[] = [
     label: "Full-Stack Product",
     title: "Full-Stack Product Engineer (TypeScript / React / AI)",
     description:
-      "Primary 1-page résumé for B2B SaaS, fintech, and startup product engineering roles — leading with end-to-end product ownership, backend systems, payments, and AI workflows.",
+      "Primary 1-page résumé for B2B SaaS, fintech, and startup product engineering roles, leading with end-to-end product ownership, backend systems, payments, and AI workflows.",
     summary:
       "Full-Stack Product Engineer with 5+ years shipping production web, mobile, desktop, and backend systems in TypeScript, React, Next.js, React Native, Node.js, and PostgreSQL. Founder & sole engineer of WispKit (SaaS + Google Play app) and previously Software Engineer at Levenza shipping agentic AI workflows, session security, and Slack/Teams integrations.",
     skills: [
@@ -46,7 +46,7 @@ export const resumes: ResumeVariant[] = [
     label: "AI-Native Full-Stack",
     title: "AI-Native Full-Stack Engineer (TypeScript / Agent Workflows / Systems)",
     description:
-      "1-page résumé for AI-first startups and developer-tool teams — leading with production AI agents, Slack/Teams integrations, monitoring and testing, and backend reliability.",
+      "1-page résumé for AI-first startups and developer-tool teams, leading with production AI agents, Slack/Teams integrations, monitoring and testing, and backend reliability.",
     summary:
       "AI-Native Full-Stack Engineer building agentic AI features, backend services, and TypeScript products since 2021. At Levenza, taught a production AI agent to handle attachments in Slack/Teams and added the monitoring and replay tests that caught failures early; now building router automation and alerts at WispKit.",
     skills: [
@@ -73,7 +73,7 @@ export const resumes: ResumeVariant[] = [
     label: "Mobile & Full-Stack",
     title: "Mobile & Full-Stack Engineer (React Native / Expo / TypeScript)",
     description:
-      "1-page résumé for React Native, Expo, and cross-platform mobile roles — leading with App Store and Google Play launches, device integrations, wallets, and full-stack backend ownership.",
+      "1-page résumé for React Native, Expo, and cross-platform mobile roles, leading with App Store and Google Play launches, device integrations, wallets, and full-stack backend ownership.",
     summary:
       "Mobile & Full-Stack Engineer with 5+ years shipping production React Native, Expo, and TypeScript apps to the App Store and Google Play alongside Next.js and Node.js backends. Built and shipped WispKit on Google Play, led solo mobile launches at Scrim, Goalr, and EarlyBean, and delivered mobile/web payment flows at Chimoney and Yusra.",
     skills: [

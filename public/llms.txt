@@ -4,7 +4,7 @@
 
 Full-Stack Product Engineer who builds AI-native products and agentic AI features, plus the web and mobile apps around them.
 
-I'm currently building [WispKit](https://wispkit.io), a multi-platform SaaS and Android app for automating MikroTik Wi-Fi hotspot and WISP networks — and I'm open to remote Full-Stack Product or AI-Native engineering roles and scoped 30–60 day contracts.
+I'm currently building [WispKit](https://wispkit.io), a multi-platform SaaS and Android app for automating MikroTik Wi-Fi hotspot and WISP networks, and I'm open to remote Full-Stack Product or AI-Native engineering roles and scoped 30–60 day contracts.
 
 Most recently, I was a Software Engineer at [Levenza](https://levenza.com/), building agentic AI features, desktop app features, and backend services for an enterprise AI agent used in Slack and Microsoft Teams. Previously, I shipped fintech wallets, payments, and mobile apps end to end at Chimoney, Scrim, Yusra, and Goalr, and owned core web application architecture and GitHub/Google/Firebase integrations at Brimble.
 
@@ -22,7 +22,7 @@ Most recently, I was a Software Engineer at [Levenza](https://levenza.com/), bui
 
 ## Featured Case Studies
 
-### WispKit (Sep 2026 – Present) — Live SaaS & Mobile Product
+### WispKit (Sep 2026 – Present): Live SaaS & Mobile Product
 
 [WispKit](https://wispkit.io): Web and Android app that helps Wi-Fi hotspot and small internet-provider businesses set up, monitor, and get paid on their MikroTik networks.
 Built with: TypeScript, Next.js, React Native, Expo, Node.js, PostgreSQL, MikroTik RouterOS, Telegram API.
@@ -31,7 +31,7 @@ Architecture: One platform across web, mobile, and desktop: automatic router set
 Key tradeoff: Had each router connect out to WispKit instead of asking operators to buy static IPs or configure VPNs, which makes onboarding far easier and keeps working on cellular and Starlink connections.
 Shipped: Live in production at wispkit.io and published on [Google Play](https://play.google.com/store/apps/details?id=io.wispkit.app).
 
-### Levenza (Mar 2025 – Dec 2026) — AI Agent Systems & Reliability
+### Levenza (Mar 2025 – Dec 2026): AI Agent Systems & Reliability
 
 [Levenza](https://levenza.com/): Agentic AI assistant that handles admin work for enterprise teams inside Slack, Microsoft Teams, and a desktop app.
 Built with: TypeScript, React, Node.js, PostgreSQL, AI Agent Workflows, Slack & Teams APIs.
@@ -40,7 +40,7 @@ Architecture: Extended the agent to read PDFs, images, and meeting invites in Sl
 Key tradeoff: Spent time on monitoring and tests, not just features: failure tracking, integration tests, and replay tests that recreate an agent failure exactly, so unpredictable AI bugs could be reproduced and fixed before they reached customers.
 Shipped: Desktop features, device security, and more reliable AI-agent workflows used by 300+ firms at levenza.com.
 
-### Scrim & Chimoney (2022 – 2024) — Fintech Payments & Wallets
+### Scrim & Chimoney (2022 – 2024): Fintech Payments & Wallets
 
 [Chimoney](https://chimoney.io) / [Google Play (Scrim → Chimoney)](https://play.google.com/store/apps/details?id=com.usescrim.app): High-trust consumer and business payment apps spanning wallets, biometric security, crypto swaps, and global transfers across iOS, Android, and web.
 Built with: TypeScript, React Native, Expo, React, Firebase, Reanimated, Payments & Wallet APIs.
@@ -51,20 +51,20 @@ Shipped: Released to iOS and Android; Scrim's Google Play listing transitioned d
 
 ## Work
 
-- **WispKit** — Founder & Full-Stack Engineer (Sep 2026 – Now). Built and shipped a web and Android app that helps Wi-Fi hotspot and small internet-provider businesses set up, monitor, and run their MikroTik networks.
-- **Levenza** — Software Engineer (Mar 2025 – Dec 2026). Built agentic AI features, desktop app features, and backend services for an enterprise AI agent used inside Slack and Microsoft Teams.
-- **GenzTechies** — Software Engineering Lead (Jul 2022 – Dec 2025). Built and maintained full-stack community web applications with Next.js and PostgreSQL, mentored engineers, and co-organized hackathons.
-- **Brimble** — Software Engineer (Jul 2022 – 2025). Owned the customer web app for a cloud hosting platform, including sign-in, form validation, and GitHub/Google/Firebase integrations.
-- **Yusra** — Software Engineer (Mar 2024 – Dec 2024). Built and shipped the full-stack mobile and web applications for a brand-wallet shopping and rewards platform using React Native, Next.js, and Supabase.
-- **Terrahaptix** — Hardware Engineering Intern, Industrial Training (Sep 2024 – Dec 2024). Student industrial training placement (SIWES) for my Computer Science degree, assembling, testing, and maintaining autonomous drones.
-- **Chimoney** — Full-Stack Developer (Mar 2024 – Jun 2024). Shipped payments, wallets, and global payout features across Chimoney's mobile and web apps.
-- **Goalr** — Mobile Engineer (Jul 2023 – Mar 2024). Sole mobile engineer: built the fitness app, connected it to health and fitness trackers, and handled iOS/Android releases.
-- **Aviato** — Backend Engineer (2023 – 2024).
-- **Scrim** — Mobile & Full-Stack Engineer (2022 – 2023). Sole mobile engineer behind a rewards and payments app shipped to iOS and Android; also built web features and payment and crypto-swap integrations.
-- **Figorr** — Mobile Engineer (Mar 2023 – Jun 2023). Sole mobile engineer on an app for monitoring IoT devices, with live device updates, alarms, and dispatch flows.
-- **EarlyBean** — Mobile Engineer (Sep 2022 – Mar 2023). Sole mobile engineer for a family finance app that teaches children money habits.
-- **Cykmore** — Web Software Engineer (Oct 2022 – Jan 2023). Shipped Vue.js and Nuxt.js web features for recruitment software alongside a cross-functional engineering team.
-- **BuildBrothers** — Software Engineer Intern (2021 – 2022). Started shipping production web apps at BuildSpace hub, including the WhoDeySell local marketplace.
+- **WispKit**: Founder & Full-Stack Engineer (Sep 2026 – Now). Built and shipped a web and Android app that helps Wi-Fi hotspot and small internet-provider businesses set up, monitor, and run their MikroTik networks.
+- **Levenza**: Software Engineer (Mar 2025 – Dec 2026). Built agentic AI features, desktop app features, and backend services for an enterprise AI agent used inside Slack and Microsoft Teams.
+- **GenzTechies**: Software Engineering Lead (Jul 2022 – Dec 2025). Built and maintained full-stack community web applications with Next.js and PostgreSQL, mentored engineers, and co-organized hackathons.
+- **Brimble**: Software Engineer (Jul 2022 – 2025). Owned the customer web app for a cloud hosting platform, including sign-in, form validation, and GitHub/Google/Firebase integrations.
+- **Yusra**: Software Engineer (Mar 2024 – Dec 2024). Built and shipped the full-stack mobile and web applications for a brand-wallet shopping and rewards platform using React Native, Next.js, and Supabase.
+- **Terrahaptix**: Hardware Engineering Intern, Industrial Training (Sep 2024 – Dec 2024). Student industrial training placement (SIWES) for my Computer Science degree, assembling, testing, and maintaining autonomous drones.
+- **Chimoney**: Full-Stack Developer (Mar 2024 – Jun 2024). Shipped payments, wallets, and global payout features across Chimoney's mobile and web apps.
+- **Goalr**: Mobile Engineer (Jul 2023 – Mar 2024). Sole mobile engineer: built the fitness app, connected it to health and fitness trackers, and handled iOS/Android releases.
+- **Aviato**: Backend Engineer (2023 – 2024).
+- **Scrim**: Mobile & Full-Stack Engineer (2022 – 2023). Sole mobile engineer behind a rewards and payments app shipped to iOS and Android; also built web features and payment and crypto-swap integrations.
+- **Figorr**: Mobile Engineer (Mar 2023 – Jun 2023). Sole mobile engineer on an app for monitoring IoT devices, with live device updates, alarms, and dispatch flows.
+- **EarlyBean**: Mobile Engineer (Sep 2022 – Mar 2023). Sole mobile engineer for a family finance app that teaches children money habits.
+- **Cykmore**: Web Software Engineer (Oct 2022 – Jan 2023). Shipped Vue.js and Nuxt.js web features for recruitment software alongside a cross-functional engineering team.
+- **BuildBrothers**: Software Engineer Intern (2021 – 2022). Started shipping production web apps at BuildSpace hub, including the WhoDeySell local marketplace.
 
 ## More Shipped Products
 
@@ -88,7 +88,7 @@ Shipped: Released to iOS and Android; Scrim's Google Play listing transitioned d
 
 ## Recognition
 
-- 1st place, GenzTechies Hackfest (Jul 2022) — SafePal, a missing-person reporting mobile app using consent-based location tracking.
+- 1st place, GenzTechies Hackfest (Jul 2022): SafePal, a missing-person reporting mobile app using consent-based location tracking.
 - Core organizer, GenzTechies hackathons (2023 – 2025).
 
 ## Education

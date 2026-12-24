@@ -102,7 +102,7 @@ export async function inspectResume(buffer: Uint8Array, data: Career, variant: R
 
     // Verify featured jobs and selected projects are intact.
     for (const job of featuredJobs(data, variant)) {
-      if (!compactText.includes(normalized(`${job.role} — ${job.company}`))
+      if (!compactText.includes(normalized(`${job.role}, ${job.company}`))
         || (variant.bullets[job.id] ?? []).some((ref) => !compactText.includes(normalized(bulletText(job, ref))))) {
         throw new Error(`${variant.id}: incomplete employer block: ${job.company}`);
       }

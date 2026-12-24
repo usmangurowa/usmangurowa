@@ -36,13 +36,13 @@ Rules:
 
 Hi [First Name],
 
-Saw [Company]'s recent [launch / Series A / changelog post about X] — really sharp move on [specific detail].
+Saw [Company]'s recent [launch / Series A / changelog post about X]. Really sharp move on [specific detail].
 
 I'm a Full-Stack Product Engineer (TypeScript, Next.js, React Native, Node.js, PostgreSQL) who recently shipped AI-agent workflows and session security at Levenza and built [WispKit](https://wispkit.io) solo across web, Android, and automated MikroTik RouterOS management.
 
 If your Q1 roadmap has [specific bottleneck: e.g., multi-tenant billing, mobile parity, or unreliable third-party syncs] competing for founder bandwidth, I can own features end to end from schema to UI.
 
-Here's a 30-second look at my shipped systems: https://usmangurowa.dev — open to a quick 15-minute chat next week?
+Here's a 30-second look at my shipped systems: https://usmangurowa.dev. Open to a quick 15-minute chat next week?
 
 Usman
 
@@ -60,7 +60,7 @@ At Levenza I extended production AI-agent pipelines to handle real-world email a
 
 I'm looking for my next remote AI-Native Full-Stack role (TypeScript, Vercel AI SDK, Temporal, Braintrust, PostgreSQL) and would love to help harden your Q1 agent roadmap.
 
-Short breakdown of what I've shipped: https://usmangurowa.dev — worth a quick call?
+Short breakdown of what I've shipped: https://usmangurowa.dev. Worth a quick call?
 
 Usman
 
@@ -78,7 +78,7 @@ If full-time Q1 headcount is still finalizing but you have a high-priority TypeS
 
 I recently built and launched [WispKit](https://wispkit.io) solo across web + Google Play and previously engineered production AI workflows at Levenza and payment apps at Chimoney/Scrim.
 
-Portfolio & case studies: https://usmangurowa.dev — happy to send a quick scope idea if there's a bottleneck on your plate.
+Portfolio & case studies: https://usmangurowa.dev. Happy to send a quick scope idea if there's a bottleneck on your plate.
 
 Usman
 
@@ -86,11 +86,11 @@ Usman
 
 ## 4. Hacker News "Who is Hiring?" Direct Email Reply
 
-**Subject:** [Role Title] from HN — Full-Stack Product Engineer (TypeScript / React / AI)
+**Subject:** [Role Title] from HN: Full-Stack Product Engineer (TypeScript / React / AI)
 
 Hi [First Name / Team],
 
-Saw your HN post for [Role Title] — [one concrete reason their problem/stack caught your eye].
+Saw your HN post for [Role Title]. [One concrete reason their problem/stack caught your eye].
 
 Quick snapshot: 5+ years shipping production TypeScript, React/Next.js, React Native/Expo, Node.js, and PostgreSQL. Most recently built AI-agent attachment workflows, Slack/Teams integrations, failure telemetry, and replay coverage at Levenza; currently shipping [WispKit](https://wispkit.io) solo (web + Google Play).
 
@@ -102,11 +102,11 @@ Usman Hassan
 
 ---
 
-## 5. Day 4 Follow-Up (Brief Value Note — Never "Just Checking In")
+## 5. Day 4 Follow-Up (Brief Value Note, Never "Just Checking In")
 
 Hi [First Name],
 
-Bumping this briefly — I noticed on [their docs / pricing / app / changelog] that [one specific, respectful observation or small idea relevant to their product].
+Bumping this briefly. I noticed on [their docs / pricing / app / changelog] that [one specific, respectful observation or small idea relevant to their product].
 
 When I tackled a similar problem on [WispKit / Levenza / Scrim], [one-sentence architectural insight]. Still keen to connect if Q1 engineering bandwidth is opening up.
 
@@ -118,7 +118,7 @@ Usman
 
 Hi [First Name],
 
-I'll keep this super short so I don't crowd your inbox — if [Role / Q1 sprint] isn't a fit right now, no worries at all.
+I'll keep this super short so I don't crowd your inbox. If [Role / Q1 sprint] isn't a fit right now, no worries at all.
 
 If a TypeScript/React/AI or Expo product bottleneck pops up later in Q1, my case studies and 1-page résumés stay live at https://usmangurowa.dev. Wishing the team a strong launch!
 
@@ -132,36 +132,36 @@ Usman
     body: `# 75-Second Loom Walkthrough Scripts (3 Case Studies)
 
 Record each video at 60–90 seconds max. Structure: **Live App (20s) -> Hard Architectural Tradeoff (35s) -> Stack & Ownership (20s)**.
-Once recorded, paste each Loom URL into \`demoUrl\` on the matching case study in \`src/data/career.ts\` — the portfolio automatically renders a \`Watch 90s walkthrough\` CTA button.
+Once recorded, paste each Loom URL into \`demoUrl\` on the matching case study in \`src/data/career.ts\`: the portfolio automatically renders a \`Watch 90s walkthrough\` CTA button.
 
 ---
 
-## 1. WispKit (Live SaaS & Mobile Product) — 75s
+## 1. WispKit (Live SaaS & Mobile Product), 75s
 
 - **[0:00–0:20] Live App:**
-  "Hey, I'm Usman. This is WispKit — a SaaS platform and Google Play Android app I built solo for Wi-Fi hotspot and WISP operators running MikroTik routers. Here's the live dashboard managing routers, printable voucher batches, online payments, and live access-point status."
+  "Hey, I'm Usman. This is WispKit, a SaaS platform and Google Play Android app I built solo for Wi-Fi hotspot and WISP operators running MikroTik routers. Here's the live dashboard managing routers, printable voucher batches, online payments, and live access-point status."
 - **[0:20–0:55] Hard Architectural Tradeoff:**
-  "The hardest problem here is that most local WISP operators run behind cellular CGNAT or Starlink with no static public IP. The naive approach forces every operator to configure static IPs or complex VPN tunnels manually — which kills onboarding. Instead, I built automated RouterOS provisioning with outbound NAT-tolerant management and real-time email/Telegram outage alerts, trading a bit more state-sync complexity on my backend for near-zero setup friction on the router."
+  "The hardest problem here is that most local WISP operators run behind cellular CGNAT or Starlink with no static public IP. The naive approach forces every operator to configure static IPs or complex VPN tunnels manually, which kills onboarding. Instead, I built automated RouterOS provisioning with outbound NAT-tolerant management and real-time email/Telegram outage alerts, trading a bit more state-sync complexity on my backend for near-zero setup friction on the router."
 - **[0:55–1:15] Stack & Ownership:**
   "I own the entire stack solo: TypeScript across Next.js, React Native and Expo for the Google Play app, Node.js, PostgreSQL, and MikroTik RouterOS automation. Happy to walk through the provisioning pipeline on a call."
 
 ---
 
-## 2. Levenza (AI Agent Systems & Reliability) — 75s
+## 2. Levenza (AI Agent Systems & Reliability), 75s
 
 - **[0:00–0:20] System Context:**
   "At Levenza, I worked as a full-stack Software Engineer on an AI platform automating administrative workflows across desktop clients, backend services, Slack, and Microsoft Teams."
 - **[0:20–0:55] Hard Architectural Tradeoff:**
-  "When an AI agent touches real company mail — PDFs, images, calendar invites — silent failures destroy user trust fast. Rather than only shipping new prompt paths, I extended the attachment-processing pipelines across Slack and Teams while investing heavily in structured failure telemetry, integration tests, and deterministic workflow-replay coverage. Being able to replay an exact failing workflow locally turned flaky non-deterministic bugs into fast, testable fixes — and alongside that I built full-stack device-session management with single and bulk remote sign-out."
+  "When an AI agent touches real company mail (PDFs, images, calendar invites), silent failures destroy user trust fast. Rather than only shipping new prompt paths, I extended the attachment-processing pipelines across Slack and Teams while investing heavily in structured failure telemetry, integration tests, and deterministic workflow-replay coverage. Being able to replay an exact failing workflow locally turned flaky non-deterministic bugs into fast, testable fixes, and alongside that I built full-stack device-session management with single and bulk remote sign-out."
 - **[0:55–1:15] Stack & Ownership:**
   "Everything ran end to end in TypeScript across the desktop conversational UI, backend APIs, and agent workflow services. Let's talk if your team is hardening agent workflows for production."
 
 ---
 
-## 3. Scrim & Chimoney (Fintech Payments & Wallets) — 75s
+## 3. Scrim & Chimoney (Fintech Payments & Wallets), 75s
 
 - **[0:00–0:20] Live Product:**
-  "Here's the fintech side of my work: I built the Scrim rewards and payments app solo from zero to iOS and Android release — which later transitioned into Chimoney's Google Play app — and then joined Chimoney's engineering team to ship wallet, payment, and payout flows across web and mobile."
+  "Here's the fintech side of my work: I built the Scrim rewards and payments app solo from zero to iOS and Android release, which later transitioned into Chimoney's Google Play app, and then joined Chimoney's engineering team to ship wallet, payment, and payout flows across web and mobile."
 - **[0:20–0:55] Hard Architectural Tradeoff:**
   "In consumer payments, you have two competing pressures: airtight security for wallets and transfers, and fast iteration when payment UX edge cases hit production. I standardized on Expo paired with native biometric authentication, encrypted secure storage, and controlled OTA updates so critical client fixes could reach users without multi-day store review delays while keeping sensitive key material locked to device hardware."
 - **[0:55–1:15] Stack & Ownership:**
@@ -184,11 +184,11 @@ Rehearse both out loud until they sound calm, crisp, and technical (under 2 minu
 
 "The toughest end-to-end system I've shipped is **WispKit**, a platform and Android app I built for WISP and Wi-Fi hotspot operators running MikroTik routers.
 
-The core constraint wasn't UI — it was unreliable edge networking. Operators deploy routers behind cellular CGNAT or Starlink with no static public IP, frequent power/uplink drops, and non-technical staff who can't debug RouterOS CLI rules.
+The core constraint wasn't UI. It was unreliable edge networking. Operators deploy routers behind cellular CGNAT or Starlink with no static public IP, frequent power/uplink drops, and non-technical staff who can't debug RouterOS CLI rules.
 
 I designed an automated RouterOS provisioning flow paired with outbound NAT-tolerant remote management so routers check in cleanly without exposing ports or requiring static IPs. On top of that control plane, I built printable voucher batch generation, online payment verification, real-time access-point outage alerts over email and Telegram, and a React Native / Expo Android app published on Google Play so operators can manage routers from the field.
 
-The key architectural tradeoff was absorbing connection state and retry logic in the backend control plane rather than pushing VPN/static-IP setup onto customers — which made onboarding dramatically simpler and kept alerts reliable over flaky uplinks.
+The key architectural tradeoff was absorbing connection state and retry logic in the backend control plane rather than pushing VPN/static-IP setup onto customers, which made onboarding dramatically simpler and kept alerts reliable over flaky uplinks.
 
 And in a team setting right before that at **Levenza**, the hardest systems challenge was reliability in non-deterministic AI-agent workflows processing email attachments like PDFs, images, and calendar invites across Slack and Teams. Pairing those pipelines with structured failure telemetry, integration tests, and deterministic workflow-replay coverage made production debugging predictable instead of guesswork."
 
@@ -196,13 +196,13 @@ And in a team setting right before that at **Levenza**, the hardest systems chal
 
 ## Q2: "How do you use AI in your daily engineering workflow?"
 
-"I treat AI coding agents as high-leverage execution multipliers — not autopilots — and I separate **architecture & verification** from **code generation**.
+"I treat AI coding agents as high-leverage execution multipliers, not autopilots, and I separate **architecture & verification** from **code generation**.
 
-Before generating code, I define the data model, failure modes, API boundaries, and acceptance invariants myself. Then I direct coding agents on well-scoped vertical slices — schema migrations, API handlers, test harnesses, or repetitive UI plumbing — so iteration speed stays high.
+Before generating code, I define the data model, failure modes, API boundaries, and acceptance invariants myself. Then I direct coding agents on well-scoped vertical slices (schema migrations, API handlers, test harnesses, or repetitive UI plumbing), so iteration speed stays high.
 
 Where I spend the most judgment is **diff review and deterministic verification**: checking edge cases like auth/session boundaries, idempotency on payments or webhooks, N+1 queries, and type safety, then backing every change with Vitest/Playwright checks or workflow replay rather than trusting a green-looking diff.
 
-On the product side, I've gone well beyond basic prompting — building attachment-processing agent pipelines, structured outputs, failure telemetry, and workflow-replay tests in production at Levenza, and working with Vercel AI SDK, Anthropic, Gemini, OpenRouter, Temporal, and Braintrust."
+On the product side, I've gone well beyond basic prompting: building attachment-processing agent pipelines, structured outputs, failure telemetry, and workflow-replay tests in production at Levenza, and working with Vercel AI SDK, Anthropic, Gemini, OpenRouter, Temporal, and Braintrust."
 `,
   },
   {
@@ -226,7 +226,7 @@ On the product side, I've gone well beyond basic prompting — building attachme
 ### About Section (Copy-Paste Ready)
 Full-Stack Product Engineer with 5+ years shipping production web, mobile, desktop, and backend systems end to end.
 
-I own ambiguous product problems from database schema and API architecture to polished interfaces and production reliability — using TypeScript, React, Next.js, React Native/Expo, Node.js, PostgreSQL, and AI-agent tooling (Vercel AI SDK, Anthropic, Gemini, Temporal, Braintrust).
+I own ambiguous product problems from database schema and API architecture to polished interfaces and production reliability, using TypeScript, React, Next.js, React Native/Expo, Node.js, PostgreSQL, and AI-agent tooling (Vercel AI SDK, Anthropic, Gemini, Temporal, Braintrust).
 
 What I've shipped:
 • WispKit (Founder & Sole Engineer): Multi-platform SaaS + Google Play app automating MikroTik RouterOS provisioning, NAT/Starlink-tolerant remote management, voucher billing, online payments, and email/Telegram outage alerts (wispkit.io).
@@ -234,7 +234,7 @@ What I've shipped:
 • Scrim & Chimoney (Mobile & Full-Stack): Built and launched iOS/Android wallet, rewards, biometric auth, crypto swap, and global payout products.
 • Yusra, Goalr & Brimble: Shipped full-stack brand-wallet commerce, multi-provider health sync (Apple Health, Strava, Garmin, Google Fit), and cloud hosting web platforms.
 
-Open to remote Full-Stack Product or AI-Native Engineering roles — as well as scoped 30–60 day Q1 contracts.
+Open to remote Full-Stack Product or AI-Native Engineering roles, as well as scoped 30–60 day Q1 contracts.
 
 Case studies & 1-page résumés: https://usmangurowa.dev
 Email: hello@usmangurowa.dev
@@ -332,9 +332,9 @@ Summary of the Dec 16, 2026 overhaul of \`usmangurowa/usmangurowa\` (\`usmanguro
 
 ## Top 3 Featured Case Studies
 
-1. **WispKit** *(Live SaaS & Mobile Product)* — automated MikroTik RouterOS provisioning, outbound NAT-tolerant management behind CGNAT/Starlink, voucher billing, online payments, Telegram/email outage alerts, web + Google Play app.
-2. **Levenza** *(AI Agent Systems & Reliability)* — multi-format email attachment ingestion (PDFs, images, calendar invites) across Slack & Microsoft Teams, desktop chat surfaces, full-stack device-session security, failure telemetry, and deterministic workflow-replay coverage.
-3. **Scrim & Chimoney** *(Fintech Payments & Wallets)* — solo iOS/Android rewards & payments app (biometric auth, encrypted storage, Expo OTA updates, crypto swaps, global transfers) transitioning into Chimoney, plus web/mobile payout engineering.
+1. **WispKit** *(Live SaaS & Mobile Product)*: automated MikroTik RouterOS provisioning, outbound NAT-tolerant management behind CGNAT/Starlink, voucher billing, online payments, Telegram/email outage alerts, web + Google Play app.
+2. **Levenza** *(AI Agent Systems & Reliability)*: multi-format email attachment ingestion (PDFs, images, calendar invites) across Slack & Microsoft Teams, desktop chat surfaces, full-stack device-session security, failure telemetry, and deterministic workflow-replay coverage.
+3. **Scrim & Chimoney** *(Fintech Payments & Wallets)*: solo iOS/Android rewards & payments app (biometric auth, encrypted storage, Expo OTA updates, crypto swaps, global transfers) transitioning into Chimoney, plus web/mobile payout engineering.
 - **Archive:** Remaining 8 shipped products (Silo, Kodo, Yusra, Goalr, Brimble, GenzTechies, Penter, WhoDeySell) live in a collapsible archive directly below the 3 case studies.
 - **Loom slot:** \`demoUrl\` field on each case study renders a \`Watch 90s walkthrough\` CTA automatically once recorded.
 
@@ -342,9 +342,9 @@ Summary of the Dec 16, 2026 overhaul of \`usmangurowa/usmangurowa\` (\`usmanguro
 
 Built via Takumi + \`pdfcn\` and verified by \`pdfjs-dist\` (exact A4, strictly 1 page, \`>= 9.0pt\` embedded Inter/Bricolage fonts, zero raster/hidden elements, live links, PDF structure tags):
 
-- \`/resume/product.pdf\` — **Full-Stack Product Engineer** (97% A4 height, 14 live links)
-- \`/resume/ai.pdf\` — **AI-Native Full-Stack Engineer** (94% A4 height, 14 live links)
-- \`/resume/mobile.pdf\` — **Mobile & Full-Stack Engineer** (97% A4 height, 14 live links)
+- \`/resume/product.pdf\`: **Full-Stack Product Engineer** (97% A4 height, 14 live links)
+- \`/resume/ai.pdf\`: **AI-Native Full-Stack Engineer** (94% A4 height, 14 live links)
+- \`/resume/mobile.pdf\`: **Mobile & Full-Stack Engineer** (97% A4 height, 14 live links)
 - Permanent redirects in \`next.config.mjs\`: \`/resume.pdf\`, \`/resume/general.pdf\`, \`/resume/frontend.pdf\` -> \`/resume/product.pdf\`; \`/resume/backend.pdf\` -> \`/resume/ai.pdf\`.
 
 ## Connected Workflows & Obsidian Integration

@@ -56,7 +56,7 @@ export async function renderSingleResume({
       fontFamilies: [theme.fonts.body],
       lang: "en",
       metadata: {
-        title: `${data.name} — ${variant.title}`,
+        title: `${data.name} | ${variant.title}`,
         description: `${variant.label} resume`,
         authors: [data.name],
         creator: "pdfcn / Takumi · scripts/generate-resumes.tsx",
@@ -98,7 +98,7 @@ export async function generateResumes({
         fontFamilies: [theme.fonts.body],
         lang: "en",
         metadata: {
-          title: `${data.name} — ${variant.title}`,
+          title: `${data.name} | ${variant.title}`,
           description: `${variant.label} resume`,
           authors: [data.name],
           creator: "pdfcn / Takumi · scripts/generate-resumes.tsx",

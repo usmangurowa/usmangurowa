@@ -206,7 +206,7 @@ export function renderPipelineMarkdown(state: PipelineState): string {
     for (const item of due) {
       const overdue = item.overdueDays > 0 ? ` (${item.overdueDays}d overdue)` : " (due today)";
       lines.push(
-        `- **${item.stage}${overdue}** — **${item.entry.company}** (${item.entry.role}) · Contact: ${item.entry.contactPerson || "Hiring Team"} ${item.entry.contactInfo ? `(${item.entry.contactInfo})` : ""} · ID: \`${item.entry.id}\``,
+        `- **${item.stage}${overdue}**: **${item.entry.company}** (${item.entry.role}) · Contact: ${item.entry.contactPerson || "Hiring Team"} ${item.entry.contactInfo ? `(${item.entry.contactInfo})` : ""} · ID: \`${item.entry.id}\``,
       );
     }
     lines.push("");
@@ -220,11 +220,11 @@ export function renderPipelineMarkdown(state: PipelineState): string {
   );
   for (const e of state.entries) {
     lines.push(
-      `| \`${e.id}\` | ${e.company} | ${e.role} | ${e.contactPerson || "—"} | ${e.channel} | ${e.appliedDate || "—"} | ${e.followUp1Date || "—"} | ${e.followUp2Date || "—"} | ${e.status} | ${e.nextAction || "—"} |`,
+      `| \`${e.id}\` | ${e.company} | ${e.role} | ${e.contactPerson || "-"} | ${e.channel} | ${e.appliedDate || "-"} | ${e.followUp1Date || "-"} | ${e.followUp2Date || "-"} | ${e.status} | ${e.nextAction || "-"} |`,
     );
   }
   if (!state.entries.length) {
-    lines.push("| — | *(No entries yet — run `pnpm jobs:pipeline add ...`)* | — | — | — | — | — | — | — | — |");
+    lines.push("| - | *(No entries yet. Run `pnpm jobs:pipeline add ...`)* | - | - | - | - | - | - | - | - |");
   }
   lines.push("");
   return lines.join("\n");
@@ -269,7 +269,7 @@ export async function printTodaySummary() {
     for (const item of due) {
       const lag = item.overdueDays > 0 ? `${item.overdueDays}d overdue` : "due today";
       console.log(
-        `  [${item.entry.id}] ${item.stage} (${lag}) — ${item.entry.company} · ${item.entry.role} · Contact: ${item.entry.contactPerson || "Hiring lead"} ${item.entry.contactInfo ? `<${item.entry.contactInfo}>` : ""}`,
+        `  [${item.entry.id}] ${item.stage} (${lag}): ${item.entry.company} · ${item.entry.role} · Contact: ${item.entry.contactPerson || "Hiring lead"} ${item.entry.contactInfo ? `<${item.entry.contactInfo}>` : ""}`,
       );
       console.log(`    Tip: Send a brief value note (never "just checking in"), then run: pnpm jobs:pipeline followup ${item.entry.id}`);
     }
@@ -281,8 +281,8 @@ export async function printTodaySummary() {
   } else {
     for (const target of targets) {
       const age = target.postedDate ? daysBetween(target.postedDate, today) : undefined;
-      const freshness = age === undefined ? "" : age <= 2 ? ` [FRESH ${age}d]` : ` [STALE ${age}d — deprioritize]`;
-      console.log(`  [${target.id}] ${target.company} — ${target.role} (${target.channel})${freshness} ${target.url}`);
+      const freshness = age === undefined ? "" : age <= 2 ? ` [FRESH ${age}d]` : ` [STALE ${age}d, deprioritize]`;
+      console.log(`  [${target.id}] ${target.company}, ${target.role} (${target.channel})${freshness} ${target.url}`);
     }
   }
 
@@ -335,7 +335,7 @@ async function cmdAdd(args: string[]) {
   }
 
   await savePipeline(state);
-  console.log(`Added [${id}] ${company} — ${role} (${status}, channel=${channel})`);
+  console.log(`Added [${id}] ${company}, ${role} (${status}, channel=${channel})`);
   if (postedDate) {
     const age = daysBetween(postedDate, today);
     if (age > 2) console.log(`  WARNING: Role posted ${age} days ago (>48h rule). Pair with direct founder outreach.`);
@@ -415,7 +415,7 @@ async function cmdList(args: string[]) {
   }
   for (const e of filtered) {
     console.log(
-      `[${e.id}] ${e.company} — ${e.role} | ${e.status} | ${e.channel} | applied: ${e.appliedDate ?? "—"} | FU1: ${e.followUp1Date ?? "—"} | FU2: ${e.followUp2Date ?? "—"}`,
+      `[${e.id}] ${e.company}, ${e.role} | ${e.status} | ${e.channel} | applied: ${e.appliedDate ?? "-"} | FU1: ${e.followUp1Date ?? "-"} | FU2: ${e.followUp2Date ?? "-"}`,
     );
   }
 }

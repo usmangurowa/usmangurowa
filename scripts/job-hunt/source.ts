@@ -184,7 +184,7 @@ export function buildUncrowdedChannelPack() {
 
   return [
     {
-      group: "Direct ATS Google Searches (Past Week — Beat LinkedIn by Days)",
+      group: "Direct ATS Google Searches (Past Week, Beat LinkedIn by Days)",
       links: [
         { label: "Ashby · Full-Stack / Product (Remote, Past Week)", url: gWeek('site:jobs.ashbyhq.com ("full stack" OR "product engineer") "remote" ("TypeScript" OR "React" OR "Next.js")') },
         { label: "Ashby · AI-Native Engineer (Remote, Past Week)", url: gWeek('site:jobs.ashbyhq.com ("AI engineer" OR "agent" OR "LLM") "TypeScript" "remote"') },
@@ -195,7 +195,7 @@ export function buildUncrowdedChannelPack() {
       ],
     },
     {
-      group: "LinkedIn Posts (Not Jobs Tab — Direct CTO/Founder Roles)",
+      group: "LinkedIn Posts (Not Jobs Tab, Direct CTO/Founder Roles)",
       links: [
         {
           label: "LinkedIn Posts · Past 24h (DM/Email Founders)",

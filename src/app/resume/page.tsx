@@ -25,7 +25,7 @@ export default function ResumePage() {
       </nav>
       <h1 className="masthead-title">Résumés</h1>
       <p className="lede">
-        Three single-column, one-page, selectable-text A4 PDFs built for ATS parsing and fast founder review — each
+        Three single-column, one-page, selectable-text A4 PDFs built for ATS parsing and fast founder review, each
         emphasizing a distinct engineering track across the same verified career history.
       </p>
       <section className="section" aria-label="Résumé downloads">

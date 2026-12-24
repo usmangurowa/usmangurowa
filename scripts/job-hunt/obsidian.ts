@@ -95,16 +95,16 @@ Synced automatically from \`usmangurowa/usmangurowa\` CLI workflows (\`pnpm jobs
 
 ## Runbooks
 
-- [Six-Week Battle Plan](runbooks/six-week-battle-plan.md) — Phase 1–4 execution checklist, daily operating commands, and loose ends
-- [LinkedIn & GitHub 30-Second Audit](runbooks/linkedin-and-github-audit.md) — copy-paste LinkedIn headline/About and 4-pinned-repo README standard
+- [Six-Week Battle Plan](runbooks/six-week-battle-plan.md): Phase 1–4 execution checklist, daily operating commands, and loose ends
+- [LinkedIn & GitHub 30-Second Audit](runbooks/linkedin-and-github-audit.md): copy-paste LinkedIn headline/About and 4-pinned-repo README standard
 
 ## Notes & Playbooks
 
-- [Pipeline Tracker](notes/pipeline.md) — live CRM table, daily quota progress, and Day 4 / Day 10 follow-ups (auto-synced)
-- [Portfolio & Resume Rebuild](notes/portfolio-rebuild.md) — positioning shifts, 3 case studies, 1-page ATS PDF specs, and workflow map
-- [Cold Outreach & Follow-Up Templates](notes/outreach-templates.md) — <5-sentence founder/CTO emails, contract wedge, HN reply, Day 4 & Day 10 value notes
-- [75-Second Loom Walkthrough Scripts](notes/loom-walkthrough-scripts.md) — WispKit, Levenza, and Scrim & Chimoney walkthrough scripts
-- [Two-Minute Interview Narratives](notes/two-minute-narratives.md) — spoken scripts for hardest system shipped and daily AI workflow
+- [Pipeline Tracker](notes/pipeline.md): live CRM table, daily quota progress, and Day 4 / Day 10 follow-ups (auto-synced)
+- [Portfolio & Resume Rebuild](notes/portfolio-rebuild.md): positioning shifts, 3 case studies, 1-page ATS PDF specs, and workflow map
+- [Cold Outreach & Follow-Up Templates](notes/outreach-templates.md): <5-sentence founder/CTO emails, contract wedge, HN reply, Day 4 & Day 10 value notes
+- [75-Second Loom Walkthrough Scripts](notes/loom-walkthrough-scripts.md): WispKit, Levenza, and Scrim & Chimoney walkthrough scripts
+- [Two-Minute Interview Narratives](notes/two-minute-narratives.md): spoken scripts for hardest system shipped and daily AI workflow
 
 ## Daily War-Room Digests
 
