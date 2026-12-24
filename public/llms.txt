@@ -2,11 +2,11 @@
 
 ## About
 
-Full-Stack Product Engineer (TypeScript / React / AI) who builds and ships web apps, mobile apps, and AI features end to end.
+Full-Stack Product Engineer who builds AI-native products and agentic AI features, plus the web and mobile apps around them.
 
 I'm currently building [WispKit](https://wispkit.io), a multi-platform SaaS and Android app for automating MikroTik Wi-Fi hotspot and WISP networks — and I'm open to remote Full-Stack Product or AI-Native engineering roles and scoped 30–60 day contracts.
 
-Most recently, I was a Software Engineer at [Levenza](https://levenza.com/), building desktop app features, backend services, and AI-agent features for an enterprise AI assistant used in Slack and Microsoft Teams. Previously, I shipped fintech wallets, payments, and mobile apps end to end at Chimoney, Scrim, Yusra, and Goalr, and owned core web application architecture and GitHub/Google/Firebase integrations at Brimble.
+Most recently, I was a Software Engineer at [Levenza](https://levenza.com/), building agentic AI features, desktop app features, and backend services for an enterprise AI agent used in Slack and Microsoft Teams. Previously, I shipped fintech wallets, payments, and mobile apps end to end at Chimoney, Scrim, Yusra, and Goalr, and owned core web application architecture and GitHub/Google/Firebase integrations at Brimble.
 
 ## Links
 
@@ -33,7 +33,7 @@ Shipped: Live in production at wispkit.io and published on [Google Play](https:/
 
 ### Levenza (Mar 2025 – Dec 2026) — AI Agent Systems & Reliability
 
-[Levenza](https://levenza.com/): Enterprise AI assistant that handles admin work for teams inside Slack, Microsoft Teams, and a desktop app.
+[Levenza](https://levenza.com/): Agentic AI assistant that handles admin work for enterprise teams inside Slack, Microsoft Teams, and a desktop app.
 Built with: TypeScript, React, Node.js, PostgreSQL, AI Agent Workflows, Slack & Teams APIs.
 Problem: The AI agent struggled with messy real-world inputs like PDF, image, and calendar-invite attachments in Slack and Teams, and when it failed, it often failed quietly.
 Architecture: Extended the agent to read PDFs, images, and meeting invites in Slack and Teams; built the desktop chat screens on top of the backend; and shipped device management with remote sign-out.
@@ -52,7 +52,7 @@ Shipped: Released to iOS and Android; Scrim's Google Play listing transitioned d
 ## Work
 
 - **WispKit** — Founder & Full-Stack Engineer (Sep 2026 – Now). Built and shipped a web and Android app that helps Wi-Fi hotspot and small internet-provider businesses set up, monitor, and run their MikroTik networks.
-- **Levenza** — Software Engineer (Mar 2025 – Dec 2026). Built desktop app features, backend services, and AI-agent features for an enterprise AI assistant used inside Slack and Microsoft Teams.
+- **Levenza** — Software Engineer (Mar 2025 – Dec 2026). Built agentic AI features, desktop app features, and backend services for an enterprise AI agent used inside Slack and Microsoft Teams.
 - **GenzTechies** — Software Engineering Lead (Jul 2022 – Dec 2025). Built and maintained full-stack community web applications with Next.js and PostgreSQL, mentored engineers, and co-organized hackathons.
 - **Brimble** — Software Engineer (Jul 2022 – 2025). Owned the customer web app for a cloud hosting platform, including sign-in, form validation, and GitHub/Google/Firebase integrations.
 - **Yusra** — Software Engineer (Mar 2024 – Dec 2024). Built and shipped the full-stack mobile and web applications for a brand-wallet shopping and rewards platform using React Native, Next.js, and Supabase.

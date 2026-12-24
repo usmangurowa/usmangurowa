@@ -21,7 +21,7 @@ export const resumes: ResumeVariant[] = [
     description:
       "Primary 1-page résumé for B2B SaaS, fintech, and startup product engineering roles — leading with end-to-end product ownership, backend systems, payments, and AI workflows.",
     summary:
-      "Full-Stack Product Engineer with 5+ years shipping production web, mobile, desktop, and backend systems in TypeScript, React, Next.js, React Native, Node.js, and PostgreSQL. Founder & sole engineer of WispKit (SaaS + Google Play app) and previously Software Engineer at Levenza shipping AI-agent workflows, session security, and Slack/Teams integrations.",
+      "Full-Stack Product Engineer with 5+ years shipping production web, mobile, desktop, and backend systems in TypeScript, React, Next.js, React Native, Node.js, and PostgreSQL. Founder & sole engineer of WispKit (SaaS + Google Play app) and previously Software Engineer at Levenza shipping agentic AI workflows, session security, and Slack/Teams integrations.",
     skills: [
       { label: "Core Stack", items: ["TypeScript", "JavaScript", "Python", "React", "Next.js", "React Native", "Expo", "Tailwind CSS"] },
       { label: "Backend & Data", items: ["Node.js", "Bun", "Hono", "PostgreSQL", "Redis", "Drizzle", "Prisma", "Supabase", "Better Auth"] },
@@ -48,9 +48,9 @@ export const resumes: ResumeVariant[] = [
     description:
       "1-page résumé for AI-first startups and developer-tool teams — leading with production AI agents, Slack/Teams integrations, monitoring and testing, and backend reliability.",
     summary:
-      "AI-Native Full-Stack Engineer building AI features, backend services, and TypeScript products since 2021. At Levenza, taught a production AI agent to handle attachments in Slack/Teams and added the monitoring and replay tests that caught failures early; now building router automation and alerts at WispKit.",
+      "AI-Native Full-Stack Engineer building agentic AI features, backend services, and TypeScript products since 2021. At Levenza, taught a production AI agent to handle attachments in Slack/Teams and added the monitoring and replay tests that caught failures early; now building router automation and alerts at WispKit.",
     skills: [
-      { label: "AI & Agents", items: ["Vercel AI SDK", "Anthropic", "Gemini", "OpenRouter", "Temporal", "Braintrust", "Workflow Replay", "Failure Telemetry"] },
+      { label: "AI & Agents", items: ["Agentic AI", "Vercel AI SDK", "Anthropic", "Gemini", "OpenRouter", "Temporal", "Braintrust", "Workflow Replay", "Failure Telemetry"] },
       { label: "Backend & APIs", items: ["TypeScript", "Python", "Node.js", "Bun", "Hono", "PostgreSQL", "Redis", "Drizzle", "Prisma", "Better Auth"] },
       { label: "Product Surfaces", items: ["React", "Next.js", "React Native", "Expo", "Tailwind CSS", "TanStack Query", "Slack & Teams APIs"] },
       { label: "Infra & Quality", items: ["Docker", "Coolify", "Cloudflare Workers", "Vercel", "Sentry", "Vitest", "Playwright", "Stripe", "Paddle"] },

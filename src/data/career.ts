@@ -74,7 +74,7 @@ export const career = {
       href: "https://levenza.com/",
       start: "Mar 2025",
       end: "Dec 2026",
-      note: "Built desktop app features, backend services, and AI-agent features for an enterprise AI assistant used inside Slack and Microsoft Teams.",
+      note: "Built agentic AI features, desktop app features, and backend services for an enterprise AI agent used inside Slack and Microsoft Teams.",
       bullets: {
         attachments:
           "Taught the production AI agent to read and act on email attachments (PDFs, images, meeting invites) in Slack and Microsoft Teams, automating multi-step admin tasks for enterprise users.",
@@ -307,7 +307,7 @@ export const career = {
       category: "AI Agent Systems & Reliability",
       when: "Mar 2025 – Dec 2026",
       blurb:
-        "Enterprise AI assistant that handles admin work for teams inside Slack, Microsoft Teams, and a desktop app.",
+        "Agentic AI assistant that handles admin work for enterprise teams inside Slack, Microsoft Teams, and a desktop app.",
       stack: [
         "TypeScript",
         "React",
