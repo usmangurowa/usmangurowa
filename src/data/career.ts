@@ -91,7 +91,7 @@ export const career = {
       role: "Software Engineering Lead",
       company: "GenzTechies",
       href: "https://genztechies.com",
-      start: "Aug 2022",
+      start: "Jul 2022",
       end: "Dec 2025",
       note: "Built and maintained full-stack community web applications with Next.js and PostgreSQL, mentored engineers, and co-organized hackathons.",
       bullets: {
