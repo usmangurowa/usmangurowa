@@ -92,8 +92,8 @@ export const career = {
       company: "GenzTechies",
       href: "https://genztechies.com",
       start: "Aug 2022",
-      end: "Now",
-      note: "Build and maintain full-stack community web applications with Next.js and PostgreSQL, mentor engineers, and co-organize hackathons.",
+      end: "Dec 2025",
+      note: "Built and maintained full-stack community web applications with Next.js and PostgreSQL, mentored engineers, and co-organized hackathons.",
       bullets: {
         delivery:
           "Built and maintained full-stack community web applications in Next.js, TypeScript, Prisma, and PostgreSQL while mentoring junior engineers and co-organizing annual hackathons.",

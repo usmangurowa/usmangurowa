@@ -38,7 +38,7 @@ export const resumes: ResumeVariant[] = [
       scrim: ["delivery", "security"],
     },
     earlierExperience:
-      "Goalr (Mobile Engineer, 2023–2024: iOS/Android app syncing Apple Health, Strava, Garmin & Google Fit) · GenzTechies (Engineering Lead, 2022–Present) · EarlyBean, Cykmore & BuildBrothers (2021–2023)",
+      "Goalr (Mobile Engineer, 2023–2024: iOS/Android app syncing Apple Health, Strava, Garmin & Google Fit) · GenzTechies (Engineering Lead, 2022–2025) · EarlyBean, Cykmore & BuildBrothers (2021–2023)",
     projects: ["silo", "kodo"],
   },
   {
@@ -65,7 +65,7 @@ export const resumes: ResumeVariant[] = [
       scrim: ["integrations"],
     },
     earlierExperience:
-      "Goalr (Mobile Engineer, 2023–2024: synced Apple Health, Strava, Garmin & Google Fit) · GenzTechies (Engineering Lead, 2022–Present) · EarlyBean & Cykmore (2022–2023) · BuildBrothers (2021–2022)",
+      "Goalr (Mobile Engineer, 2023–2024: synced Apple Health, Strava, Garmin & Google Fit) · GenzTechies (Engineering Lead, 2022–2025) · EarlyBean & Cykmore (2022–2023) · BuildBrothers (2021–2022)",
     projects: ["kodo", "silo"],
   },
   {
@@ -92,7 +92,7 @@ export const resumes: ResumeVariant[] = [
       scrim: ["delivery", "security"],
     },
     earlierExperience:
-      "Brimble (Software Engineer, 2022–2025: Next.js hosting platform & OAuth integrations) · EarlyBean (Sole Mobile Engineer, 2022–2023) · GenzTechies (Engineering Lead, 2022–Present) · Cykmore & BuildBrothers (2021–2023)",
+      "Brimble (Software Engineer, 2022–2025: Next.js hosting platform & OAuth integrations) · EarlyBean (Sole Mobile Engineer, 2022–2023) · GenzTechies (Engineering Lead, 2022–2025) · Cykmore & BuildBrothers (2021–2023)",
     projects: ["silo", "kodo"],
   },
 ];

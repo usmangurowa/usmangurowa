@@ -53,7 +53,7 @@ Shipped: Released to iOS and Android; Scrim's Google Play listing transitioned d
 
 - **WispKit** — Founder & Full-Stack Engineer (Sep 2026 – Now). Built and shipped a web and Android app that helps Wi-Fi hotspot and small internet-provider businesses set up, monitor, and run their MikroTik networks.
 - **Levenza** — Software Engineer (Mar 2025 – Dec 2026). Built desktop app features, backend services, and AI-agent features for an enterprise AI assistant used inside Slack and Microsoft Teams.
-- **GenzTechies** — Software Engineering Lead (Aug 2022 – Now). Build and maintain full-stack community web applications with Next.js and PostgreSQL, mentor engineers, and co-organize hackathons.
+- **GenzTechies** — Software Engineering Lead (Aug 2022 – Dec 2025). Built and maintained full-stack community web applications with Next.js and PostgreSQL, mentored engineers, and co-organized hackathons.
 - **Brimble** — Software Engineer (Jul 2022 – 2025). Owned the customer web app for a cloud hosting platform, including sign-in, form validation, and GitHub/Google/Firebase integrations.
 - **Yusra** — Software Engineer (Mar 2024 – Dec 2024). Built and shipped the full-stack mobile and web applications for a brand-wallet shopping and rewards platform using React Native, Next.js, and Supabase.
 - **Terrahaptix** — Hardware Engineering Intern, Industrial Training (Sep 2024 – Dec 2024). Student industrial training placement (SIWES) for my Computer Science degree, assembling, testing, and maintaining autonomous drones.
@@ -89,7 +89,7 @@ Shipped: Released to iOS and Android; Scrim's Google Play listing transitioned d
 ## Recognition
 
 - 1st place, GenzTechies Hackfest (Jul 2022) — SafePal, a missing-person reporting mobile app using consent-based location tracking.
-- Core organizer, GenzTechies hackathons (2023 – Now).
+- Core organizer, GenzTechies hackathons (2023 – 2025).
 
 ## Education
 

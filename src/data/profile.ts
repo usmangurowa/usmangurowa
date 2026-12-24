@@ -71,7 +71,7 @@ export const profile = {
       detail: "GenzTechies hackathons",
       href: "https://genztechies.com",
       start: "2023",
-      end: "Now",
+      end: "2025",
       note: "Software engineering lead and core organizer across multiple hackathons, mentoring builders and shipping community web tooling.",
     },
   ] satisfies LedgerItem[],
