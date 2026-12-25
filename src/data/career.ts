@@ -60,9 +60,11 @@ export const career = {
       note: "Built and shipped a web and Android app that helps Wi-Fi hotspot and small internet-provider businesses set up, monitor, and run their MikroTik networks.",
       bullets: {
         platform:
-          "Built and launched WispKit across web, mobile, and desktop with TypeScript, Next.js, React Native, and Expo, so operators run their whole Wi-Fi business from one app.",
+          "Built and launched WispKit solo: a Node.js server, Next.js dashboard, Electron Mac app, and React Native Android app with vouchers, online payments, and email/Telegram outage alerts, self-hosted on Linux with Docker.",
         networking:
-          "Built one-click MikroTik router setup, remote management that works even on Starlink or mobile internet with no fixed IP, printable Wi-Fi vouchers, online payments, and email/Telegram outage alerts.",
+          "Built a WireGuard hub on Linux that every router dials out to (with an SSTP fallback for older routers), so one-click MikroTik setup and remote management work on Starlink or mobile internet with no fixed IP.",
+        agent:
+          "Built an AI agent inside WispKit that diagnoses routers with eleven server-side checks, reads stored logs, and chats on web and Telegram; any tool that changes a router waits for the owner to tap Approve.",
         mobile:
           "Built and shipped the WispKit Android app on Google Play with React Native and Expo so operators can manage routers, hotspots, vouchers, and customer usage from the field.",
       },
@@ -271,7 +273,10 @@ export const career = {
         "Expo",
         "Node.js",
         "PostgreSQL",
+        "Electron",
+        "WireGuard",
         "MikroTik RouterOS",
+        "Vercel AI SDK",
         "Telegram API",
       ],
       story: [
@@ -281,11 +286,11 @@ export const career = {
         },
         {
           label: "Architecture",
-          text: "One platform across web, mobile, and desktop: automatic router setup, remote management that works without a fixed IP, printable voucher batches, online payments, and instant email/Telegram alerts when an access point goes down.",
+          text: "One platform across a web dashboard, an Electron Mac app, and an Android app: automatic router setup, a self-hosted WireGuard network for remote management without a fixed IP, printable voucher batches, online payments, instant email/Telegram alerts when an access point goes down, and an AI agent that diagnoses routers and asks before changing anything.",
         },
         {
           label: "Key tradeoff",
-          text: "Had each router connect out to WispKit instead of asking operators to buy static IPs or configure VPNs, which makes onboarding far easier and keeps working on cellular and Starlink connections.",
+          text: "Had each router dial out over WireGuard to a hub WispKit runs and watches by handshake (SSTP for routers too old for WireGuard), instead of asking operators to buy static IPs or set up VPNs themselves. Onboarding is far easier, and it keeps working on cellular and Starlink connections.",
         },
         {
           label: "Shipped",

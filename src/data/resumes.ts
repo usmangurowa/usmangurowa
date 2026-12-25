@@ -25,8 +25,8 @@ export const resumes: ResumeVariant[] = [
     skills: [
       { label: "Core Stack", items: ["TypeScript", "JavaScript", "Python", "React", "Next.js", "React Native", "Expo", "Tailwind CSS"] },
       { label: "Backend & Data", items: ["Node.js", "Bun", "Hono", "PostgreSQL", "Redis", "Drizzle", "Prisma", "Supabase", "Better Auth"] },
-      { label: "AI & Workflows", items: ["Vercel AI SDK", "Anthropic", "Gemini", "OpenRouter", "Temporal", "Braintrust", "Agent Observability"] },
-      { label: "Payments & Infra", items: ["Stripe", "Paddle", "Docker", "Coolify", "Cloudflare Workers", "Vercel", "Sentry", "Vitest", "Playwright"] },
+      { label: "AI & Workflows", items: ["Claude Code", "Vercel AI SDK", "Anthropic", "Gemini", "OpenRouter", "Temporal", "Braintrust", "Agent Observability"] },
+      { label: "Payments & Infra", items: ["Stripe", "Paddle", "Docker", "Linux", "WireGuard", "Electron", "Cloudflare Workers", "Sentry", "Vitest", "Playwright"] },
     ],
     featuredWork: ["wispkit", "levenza", "brimble", "yusra", "chimoney", "scrim"],
     bullets: {
@@ -48,16 +48,16 @@ export const resumes: ResumeVariant[] = [
     description:
       "1-page résumé for AI-first startups and developer-tool teams, leading with production AI agents, Slack/Teams integrations, monitoring and testing, and backend reliability.",
     summary:
-      "AI-Native Full-Stack Engineer building agentic AI features, backend services, and TypeScript products since 2021. At Levenza, taught a production AI agent to handle attachments in Slack/Teams and added the monitoring and replay tests that caught failures early; now building router automation and alerts at WispKit.",
+      "AI-Native Full-Stack Engineer building agentic AI features, backend services, and TypeScript products since 2021. At Levenza, taught a production AI agent to handle attachments in Slack/Teams and added the monitoring and replay tests that caught failures early; now building WispKit: a router-diagnosis agent that asks before it acts, a self-hosted WireGuard network, and web, Electron, and Android apps.",
     skills: [
-      { label: "AI & Agents", items: ["Agentic AI", "Vercel AI SDK", "Anthropic", "Gemini", "OpenRouter", "Temporal", "Braintrust", "Workflow Replay", "Failure Telemetry"] },
+      { label: "AI & Agents", items: ["Agentic AI", "Claude Code", "Vercel AI SDK", "Anthropic", "Gemini", "OpenRouter", "Temporal", "Braintrust", "Workflow Replay", "Failure Telemetry"] },
       { label: "Backend & APIs", items: ["TypeScript", "Python", "Node.js", "Bun", "Hono", "PostgreSQL", "Redis", "Drizzle", "Prisma", "Better Auth"] },
       { label: "Product Surfaces", items: ["React", "Next.js", "React Native", "Expo", "Tailwind CSS", "TanStack Query", "Slack & Teams APIs"] },
-      { label: "Infra & Quality", items: ["Docker", "Coolify", "Cloudflare Workers", "Vercel", "Sentry", "Vitest", "Playwright", "Stripe", "Paddle"] },
+      { label: "Infra & Quality", items: ["Docker", "Linux", "WireGuard", "Electron", "Coolify", "Cloudflare Workers", "Sentry", "Vitest", "Playwright"] },
     ],
     featuredWork: ["wispkit", "levenza", "brimble", "yusra", "chimoney", "scrim"],
     bullets: {
-      wispkit: ["networking", "platform"],
+      wispkit: ["agent", "networking", "platform"],
       levenza: ["attachments", "reliability", "sessions", "desktop"],
       brimble: ["integrations"],
       yusra: ["fullstack"],
@@ -80,7 +80,7 @@ export const resumes: ResumeVariant[] = [
       { label: "Mobile & Native", items: ["React Native", "Expo", "EAS", "Reanimated", "Skia", "Biometric Auth", "Secure Storage", "OTA Updates", "App Store & Play"] },
       { label: "Web & State", items: ["TypeScript", "JavaScript", "React", "Next.js", "Zustand", "TanStack Query", "Tailwind CSS"] },
       { label: "Backend & AI", items: ["Node.js", "Hono", "PostgreSQL", "Supabase", "Firebase", "Drizzle", "Better Auth", "Vercel AI SDK"] },
-      { label: "Delivery & Tests", items: ["Docker", "Coolify", "Sentry", "Push Notifications", "Stripe", "Vitest", "Playwright"] },
+      { label: "Delivery & Tests", items: ["Docker", "Electron", "WireGuard", "Sentry", "Push Notifications", "Stripe", "Vitest", "Playwright"] },
     ],
     featuredWork: ["wispkit", "levenza", "yusra", "chimoney", "goalr", "scrim"],
     bullets: {
