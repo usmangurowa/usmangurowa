@@ -29,7 +29,7 @@ function Job({ job, bullets }: { job: Career["work"][number]; bullets: ResumeBul
   return (
     <View wrap={false} style={{ marginBottom: theme.entryGap }}>
       <Text noMargin>
-        <Emphasis>{job.role}</Emphasis>{" — "}<Link href={job.href}>{job.company}</Link>
+        <Emphasis>{job.role}</Emphasis>{", "}<Link href={job.href}>{job.company}</Link>
         <Text noMargin style={{ color: theme.colors.muted }}>{" | "}{dateRange(job.start, job.end)}</Text>
       </Text>
       {bullets.map((ref, idx) => (
@@ -50,7 +50,7 @@ function Project({ project }: { project: Career["projects"][number] }) {
         {project.links.map((link) => (
           <React.Fragment key={link.href}>{" | "}<Link href={link.href}>{link.label}</Link></React.Fragment>
         ))}
-        {" — "}{project.blurb}{" "}
+        {". "}{project.blurb}{" "}
         <Text noMargin style={{ color: theme.colors.muted }}>
           <Emphasis>Stack: </Emphasis>{project.stack.join(", ")}
         </Text>
@@ -115,7 +115,7 @@ export function ResumeDocument({ variant, data = career }: { variant: ResumeVari
         {[
           ...data.education.map((item) => (
             <Text key={item.name} noMargin style={{ marginBottom: 1.5 }}>
-              <Emphasis>{item.name}</Emphasis>{" — "}
+              <Emphasis>{item.name}</Emphasis>{", "}
               <Link href={item.href}>{item.detail}</Link>
               <Text noMargin style={{ color: theme.colors.muted }}>{" | "}{dateRange(item.start, item.end)}</Text>
             </Text>

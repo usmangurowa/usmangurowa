@@ -19,9 +19,9 @@ export const resumes: ResumeVariant[] = [
     label: "Full-Stack Product",
     title: "Full-Stack Product Engineer (TypeScript / React / AI)",
     description:
-      "Primary 1-page résumé for B2B SaaS, fintech, and startup product engineering roles — leading with end-to-end product ownership, backend systems, payments, and AI workflows.",
+      "Primary 1-page résumé for B2B SaaS, fintech, and startup product engineering roles, leading with end-to-end product ownership, backend systems, payments, and AI workflows.",
     summary:
-      "Full-Stack Product Engineer with 5+ years shipping production web, mobile, desktop, and backend systems in TypeScript, React, Next.js, React Native, Node.js, and PostgreSQL. Founder & sole engineer of WispKit (SaaS + Google Play app) and previously Software Engineer at Levenza shipping AI-agent workflows, session security, and Slack/Teams integrations.",
+      "Full-Stack Product Engineer with 5+ years shipping production web, mobile, desktop, and backend systems in TypeScript, React, Next.js, React Native, Node.js, and PostgreSQL. Founder & sole engineer of WispKit (SaaS + Google Play app) and previously Software Engineer at Levenza shipping agentic AI workflows, session security, and Slack/Teams integrations.",
     skills: [
       { label: "Core Stack", items: ["TypeScript", "JavaScript", "Python", "React", "Next.js", "React Native", "Expo", "Tailwind CSS"] },
       { label: "Backend & Data", items: ["Node.js", "Bun", "Hono", "PostgreSQL", "Redis", "Drizzle", "Prisma", "Supabase", "Better Auth"] },
@@ -38,7 +38,7 @@ export const resumes: ResumeVariant[] = [
       scrim: ["delivery", "security"],
     },
     earlierExperience:
-      "Goalr (Mobile Engineer, 2023–2024: iOS/Android app syncing Apple Health, Strava, Garmin & Google Fit) · GenzTechies (Engineering Lead, 2022–Present) · EarlyBean, Cykmore & BuildBrothers (2021–2023)",
+      "Goalr (Mobile Engineer, 2023–2024: iOS/Android app syncing Apple Health, Strava, Garmin & Google Fit) · GenzTechies (Engineering Lead, 2022–2025) · EarlyBean, Cykmore & BuildBrothers (2021–2023)",
     projects: ["silo", "kodo"],
   },
   {
@@ -46,11 +46,11 @@ export const resumes: ResumeVariant[] = [
     label: "AI-Native Full-Stack",
     title: "AI-Native Full-Stack Engineer (TypeScript / Agent Workflows / Systems)",
     description:
-      "1-page résumé for AI-first startups and developer-tool teams — putting production AI-agent pipelines, workflow observability/replay, tool integrations, and backend reliability first.",
+      "1-page résumé for AI-first startups and developer-tool teams, leading with production AI agents, Slack/Teams integrations, monitoring and testing, and backend reliability.",
     summary:
-      "AI-Native Full-Stack Engineer shipping agentic workflows, backend services, and TypeScript products since 2021. Built attachment-processing AI agents, Slack/Teams integrations, failure telemetry, and deterministic workflow-replay coverage at Levenza; currently shipping automated RouterOS provisioning and alerts at WispKit.",
+      "AI-Native Full-Stack Engineer building agentic AI features, backend services, and TypeScript products since 2021. At Levenza, taught a production AI agent to handle attachments in Slack/Teams and added the monitoring and replay tests that caught failures early; now building router automation and alerts at WispKit.",
     skills: [
-      { label: "AI & Agents", items: ["Vercel AI SDK", "Anthropic", "Gemini", "OpenRouter", "Temporal", "Braintrust", "Workflow Replay", "Failure Telemetry"] },
+      { label: "AI & Agents", items: ["Agentic AI", "Vercel AI SDK", "Anthropic", "Gemini", "OpenRouter", "Temporal", "Braintrust", "Workflow Replay", "Failure Telemetry"] },
       { label: "Backend & APIs", items: ["TypeScript", "Python", "Node.js", "Bun", "Hono", "PostgreSQL", "Redis", "Drizzle", "Prisma", "Better Auth"] },
       { label: "Product Surfaces", items: ["React", "Next.js", "React Native", "Expo", "Tailwind CSS", "TanStack Query", "Slack & Teams APIs"] },
       { label: "Infra & Quality", items: ["Docker", "Coolify", "Cloudflare Workers", "Vercel", "Sentry", "Vitest", "Playwright", "Stripe", "Paddle"] },
@@ -65,7 +65,7 @@ export const resumes: ResumeVariant[] = [
       scrim: ["integrations"],
     },
     earlierExperience:
-      "Goalr (Mobile Engineer, 2023–2024: multi-provider health API pipelines) · GenzTechies (Engineering Lead, 2022–Present) · EarlyBean & Cykmore (2022–2023) · BuildBrothers (2021–2022)",
+      "Goalr (Mobile Engineer, 2023–2024: synced Apple Health, Strava, Garmin & Google Fit) · GenzTechies (Engineering Lead, 2022–2025) · EarlyBean & Cykmore (2022–2023) · BuildBrothers (2021–2022)",
     projects: ["kodo", "silo"],
   },
   {
@@ -73,7 +73,7 @@ export const resumes: ResumeVariant[] = [
     label: "Mobile & Full-Stack",
     title: "Mobile & Full-Stack Engineer (React Native / Expo / TypeScript)",
     description:
-      "1-page résumé for React Native, Expo, and cross-platform mobile roles — leading with App Store and Google Play launches, device integrations, wallets, and full-stack backend ownership.",
+      "1-page résumé for React Native, Expo, and cross-platform mobile roles, leading with App Store and Google Play launches, device integrations, wallets, and full-stack backend ownership.",
     summary:
       "Mobile & Full-Stack Engineer with 5+ years shipping production React Native, Expo, and TypeScript apps to the App Store and Google Play alongside Next.js and Node.js backends. Built and shipped WispKit on Google Play, led solo mobile launches at Scrim, Goalr, and EarlyBean, and delivered mobile/web payment flows at Chimoney and Yusra.",
     skills: [
@@ -92,7 +92,7 @@ export const resumes: ResumeVariant[] = [
       scrim: ["delivery", "security"],
     },
     earlierExperience:
-      "Brimble (Software Engineer, 2022–2025: Next.js hosting platform & OAuth integrations) · EarlyBean (Sole Mobile Engineer, 2022–2023) · GenzTechies (Engineering Lead, 2022–Present) · Cykmore & BuildBrothers (2021–2023)",
+      "Brimble (Software Engineer, 2022–2025: Next.js hosting platform & OAuth integrations) · EarlyBean (Sole Mobile Engineer, 2022–2023) · GenzTechies (Engineering Lead, 2022–2025) · Cykmore & BuildBrothers (2021–2023)",
     projects: ["silo", "kodo"],
   },
 ];

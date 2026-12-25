@@ -38,15 +38,15 @@ export const profile = {
   locationShort: career.locationShort,
   title: "Full-Stack Product Engineer",
   standfirst:
-    "Full-Stack Product Engineer (TypeScript / React / AI) shipping production web, mobile, and agentic systems end to end.",
+    "Full-Stack Product Engineer who builds AI-native products and agentic AI features, plus the web and mobile apps around them.",
   description:
-    "Usman Hassan is a Full-Stack Product Engineer (TypeScript, React, React Native, Node.js, AI workflows) shipping production web, mobile, and agentic systems — currently building WispKit, previously at Levenza, and open to remote engineering roles and scoped contracts.",
+    "Usman Hassan is a Full-Stack Product Engineer (TypeScript, React, React Native, Node.js) who builds AI-native products and agentic AI features, plus the web and mobile apps around them. Currently building WispKit, previously at Levenza, and open to remote engineering roles and scoped contracts.",
   currentRole: career.work[0],
   currentFocus:
-    "a multi-platform SaaS and Android app for automating MikroTik Wi-Fi hotspot and WISP networks — and I'm open to remote Full-Stack Product or AI-Native engineering roles and scoped 30–60 day contracts.",
+    "a multi-platform SaaS and Android app for automating MikroTik Wi-Fi hotspot and WISP networks, and I'm open to remote Full-Stack Product or AI-Native engineering roles and scoped 30–60 day contracts.",
   previousRole: career.work[1],
   previousFocus:
-    "building desktop conversational surfaces, backend APIs, device-session security, and observable AI-agent workflows across Slack and Microsoft Teams.",
+    "building agentic AI features, desktop app features, and backend services for an enterprise AI agent used in Slack and Microsoft Teams.",
   bio: [
     "Previously, I shipped fintech wallets, payments, and mobile apps end to end at Chimoney, Scrim, Yusra, and Goalr, and owned core web application architecture and GitHub/Google/Firebase integrations at Brimble.",
   ],
@@ -71,7 +71,7 @@ export const profile = {
       detail: "GenzTechies hackathons",
       href: "https://genztechies.com",
       start: "2023",
-      end: "Now",
+      end: "2025",
       note: "Software engineering lead and core organizer across multiple hackathons, mentoring builders and shipping community web tooling.",
     },
   ] satisfies LedgerItem[],

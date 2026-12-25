@@ -7,9 +7,9 @@ No content is fetched or uploaded while rendering.
 
 ## Master variants
 
-- `public/resume/product.pdf` — **Full-Stack Product Engineer** (B2B SaaS, fintech, consumer startups)
-- `public/resume/ai.pdf` — **AI-Native Full-Stack Engineer** (AI-first startups, agent workflows, developer tools)
-- `public/resume/mobile.pdf` — **Mobile & Full-Stack Engineer** (React Native, Expo, cross-platform apps)
+- `public/resume/product.pdf`: **Full-Stack Product Engineer** (B2B SaaS, fintech, consumer startups)
+- `public/resume/ai.pdf`: **AI-Native Full-Stack Engineer** (AI-first startups, agent workflows, developer tools)
+- `public/resume/mobile.pdf`: **Mobile & Full-Stack Engineer** (React Native, Expo, cross-platform apps)
 
 ## pdfcn provenance
 
